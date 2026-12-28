@@ -1,0 +1,165 @@
+﻿date/time,settlement id,type,order id,sku,description,quantity,marketplace,fulfillment,order city,Country,Currency,product sales,shipping credits,promotional rebates,selling fees,fba fees,other transaction fees,other,total,Transaction Status
+02/01/2026,84884099955,Order,897-4387743-9109502,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Santo Domingo De La Calzada,Spain,EUR,13.18,0,0,-2.07,-6.98,-0.04,0,4.09,Released
+02/01/2026,84884099955,Order,693-1399964-2712678,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Pelayos De La Presa,Spain,EUR,13.18,0,0,-2.07,-6.98,-0.04,0,4.09,Released
+05/01/2026,84884099955,Order,533-2788820-5060052,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Cumbre Del Sol,Spain,EUR,13.18,0,0,-2.07,-6.98,-0.04,0,4.09,Released
+06/01/2026,84884099955,Order,932-3871102-2044223,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Pilar De La Horadada,Spain,EUR,13.18,0,0,-2.07,-6.98,-0.04,0,4.09,Released
+06/01/2026,84884099955,Order,835-6866056-7255064,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Burgos,Spain,EUR,13.18,0,0,-2.07,-6.98,-0.04,0,4.09,Released
+06/01/2026,84884099955,Order,610-9882533-8242647,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Llanca,Spain,EUR,13.18,0,0,-2.07,-6.98,-0.04,0,4.09,Released
+07/01/2026,84884099955,Order,770-5092076-3338334,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Collado Villaba,Spain,EUR,13.18,0,0,-2.07,-6.98,-0.04,0,4.09,Released
+07/01/2026,84884099955,Order,830-9669852-5050401,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,San Antonio Abad,Spain,EUR,13.18,0,0,-2.07,-6.98,-0.04,0,4.09,Released
+07/01/2026,84884099955,Order,547-3353331-2103831,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Carrión De Calatrava,Spain,EUR,13.18,0,0,-2.07,-6.98,-0.04,0,4.09,Released
+07/01/2026,84884099955,FBA Inventory Fee,,,FBA Storage Fee,0,amazon.es,Shopify,,Spain,EUR,0,0,0,0,0,0,-0.01,-0.01,Released
+08/01/2026,84884099955,Transfer,,,Bank Transfer,0,amazon.es,Shopify,,Spain,EUR,0,0,0,0,0,0,-24.54,-24.54,Released
+09/01/2026,84884099955,Order,681-3549059-3652022,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Sa Coma,Spain,EUR,13.18,0,0,-2.07,-6.98,-0.04,0,4.09,Released
+12/01/2026,84884099955,Order,547-1171326-3225481,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Madrid,Spain,EUR,13.18,0,0,-2.07,-6.98,-0.04,0,4.09,Released
+13/01/2026,84884099955,Order,606-8084420-4140551,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Barcelona,Spain,EUR,13.18,0,0,-2.07,-6.98,-0.04,0,4.09,Released
+13/01/2026,84884099955,Order,720-9116612-7787306,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Cortes De La Frontera,Spain,EUR,13.18,0,0,-2.07,-6.98,-0.04,0,4.09,Released
+14/01/2026,84884099955,Order,838-5029237-5644365,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Veigue - Sada,Spain,EUR,13.05,0,0,-2.05,-6.98,-0.04,0,3.98,Released
+14/01/2026,84884099955,Refund,844-6724616-5296868,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Pelayos De La Presa,Spain,EUR,-13.18,0,0,1.66,0,0.04,0,-11.48,Released
+16/01/2026,80690061101,Order,774-9926882-1366957,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Montequinto,Spain,EUR,13.18,2.06,0,-2.07,-9.07,-0.04,0,4.06,Released
+17/01/2026,80690061101,Order,826-4385228-8508230,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Fenais Da Luz,Spain,EUR,13.18,0,0,-2.07,-6.98,-0.04,0,4.09,Released
+19/01/2026,80690061101,Order,825-6701799-7553401,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Malaga,Spain,EUR,13.18,0,0,-2.07,-6.98,-0.04,0,4.09,Released
+21/01/2026,80690061101,Order,884-9239686-5937979,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Setubal,Spain,EUR,13.18,0,0,-2.07,-6.98,-0.04,0,4.09,Released
+22/01/2026,80690061101,Transfer,,,Bank Transfer,0,amazon.es,Shopify,,Spain,EUR,0,0,0,0,0,0,-33.31,-33.31,Released
+22/01/2026,80690061101,Order,787-3996322-4447687,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Tarragona,Spain,EUR,13.18,0,0,-2.07,-6.98,-0.04,0,4.09,Released
+22/01/2026,80690061101,Order,920-1796610-9562359,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Madrid,Spain,EUR,13.18,0,0,-2.07,-6.98,-0.04,0,4.09,Released
+26/01/2026,80690061101,Order,784-2546807-6174837,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Burgos,Spain,EUR,13.18,0,0,-2.07,-6.98,-0.04,0,4.09,Released
+28/01/2026,80690061101,Order,676-5663868-5882447,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Alcorcón,Spain,EUR,13.18,0,0,-2.07,-6.98,-0.04,0,4.09,Released
+28/01/2026,80690061101,Order,633-2667866-8402264,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Vilanova I La Geltrú,Spain,EUR,13.18,0,0,-2.07,-6.98,-0.04,0,4.09,Released
+29/01/2026,91941429631,Order,767-1480626-7430818,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Coin,Spain,EUR,13.18,0,0,-2.07,-6.98,-0.04,0,4.09,Released
+29/01/2026,91941429631,Order,618-4698783-5502097,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.es,Amazon,Coin,Spain,EUR,15.66,0,0,-2.46,-3.72,-0.05,0,9.43,Released
+31/01/2026,91941429631,Order,914-3660002-9479269,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Canet De Mar,Spain,EUR,13.18,0,0,-2.07,-6.98,-0.04,0,4.09,Released
+02/02/2026,91941429631,Order,684-7289851-6107322,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Alcochete,Spain,EUR,13.18,0,0,-2.07,-6.98,-0.04,0,4.09,Released
+02/02/2026,91941429631,Order,931-2548201-2091837,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Arenillas De Nuño Pérez,Spain,EUR,13.18,0.59,0,-2.07,-7.58,-0.04,0,4.08,Released
+02/02/2026,91941429631,Order,567-7140331-9780172,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Coin,Spain,EUR,13.18,0,0,-2.07,-6.98,-0.04,0,4.09,Released
+03/02/2026,91941429631,Order,851-8468371-6010704,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Madrid,Spain,EUR,13.18,0,0,-2.07,-6.98,-0.04,0,4.09,Released
+03/02/2026,91941429631,Order,989-5129197-6523019,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Pillar Of The Horadada,Spain,EUR,13.18,0,0,-2.07,-6.98,-0.04,0,4.09,Released
+05/02/2026,91941429631,Transfer,,,Bank Transfer,0,amazon.es,Shopify,,Spain,EUR,0,0,0,0,0,0,-44.85,-44.85,Released
+05/02/2026,91941429631,Order,858-6903569-2772330,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Portela - Loures,Spain,EUR,13.18,0,0,-2.07,-6.98,-0.04,0,4.09,Released
+05/02/2026,91941429631,Refund,723-7700556-4321793,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Arenillas De Nuño Pérez,Spain,EUR,-13.18,-0.59,0,1.66,0.6,0.04,0,-11.47,Released
+07/02/2026,91941429631,Order,536-1464356-8097050,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Segovia,Spain,EUR,13.18,0,0,-2.07,-6.98,-0.04,0,4.09,Released
+09/02/2026,91941429631,Order,989-6257786-6032155,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Canovelles,Spain,EUR,13.18,0,0,-2.07,-6.98,-0.04,0,4.09,Released
+10/02/2026,91941429631,Order,662-9291535-4043822,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Porto Salvo,Spain,EUR,13.18,0,0,-2.07,-6.98,-0.04,0,4.09,Released
+11/02/2026,91941429631,FBA Inventory Fee,711-7617581-5307337,,FBA Disposal Fee,0,amazon.es,Shopify,,Spain,EUR,0,0,0,0,0,0,-0.74,-0.74,Released
+12/02/2026,91579942580,Order,721-5254817-5383717,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Zamora,Spain,EUR,13.18,0.59,0,-2.07,-7.58,-0.04,0,4.08,Released
+16/02/2026,91579942580,Order,826-5117979-2837030,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,El Álamo,Spain,EUR,13.18,0,0,-2.07,-6.98,-0.04,0,4.09,Released
+16/02/2026,91579942580,Order,535-6045232-5059034,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.es,Amazon,El Álamo,Spain,EUR,15.66,0,0,-2.46,-3.72,-0.05,0,9.43,Released
+16/02/2026,91579942580,Order,515-1629854-4784317,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Biscoitos,Spain,EUR,13.18,0,0,-2.07,-6.98,-0.04,0,4.09,Released
+17/02/2026,91579942580,Order,860-5439910-8810133,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Pelayos De La Presa,Spain,EUR,13.18,0,0,-2.07,-6.98,-0.04,0,4.09,Released
+18/02/2026,91579942580,Order,705-7504284-6438000,9309118048,CLARK'S Cutting Board Oil 12oz,2,amazon.es,Amazon,Fino Mornasco,Spain,EUR,26.36,3.79,0,-4.14,-17.85,-0.08,0,8.08,Released
+19/02/2026,91579942580,Transfer,,,Bank Transfer,0,amazon.es,Shopify,,Spain,EUR,0,0,0,0,0,0,-42.2,-42.2,Released
+21/02/2026,91579942580,Refund,592-3743625-1308136,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.es,Amazon,El Álamo,Spain,EUR,-15.66,0,0,1.97,0,0.05,0,-13.64,Released
+23/02/2026,91579942580,Order,933-6121793-3338173,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Bilbao,Spain,EUR,13.18,0,0,-2.07,-6.98,-0.04,0,4.09,Released
+23/02/2026,91579942580,Order,860-6936143-5760355,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Zaragoza,Spain,EUR,13.05,0,0,-2.05,-6.98,-0.04,0,3.98,Released
+23/02/2026,91579942580,Order,780-5825264-2183183,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Moraira,Spain,EUR,13.18,0,0,-2.07,-6.98,-0.04,0,4.09,Released
+24/02/2026,91579942580,Order,949-9460787-5425764,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.es,Amazon,Bilbao,Spain,EUR,15.66,0.65,-0.65,-2.46,-3.72,-0.05,0,9.43,Released
+25/02/2026,91579942580,Order,750-8302265-5920945,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Benalmádena,Spain,EUR,13.18,0,0,-2.07,-6.98,-0.04,0,4.09,Released
+27/02/2026,88029978969,Order,773-8388964-7370996,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Manilva,Spain,EUR,13.18,0,0,-2.07,-6.98,-0.04,0,4.09,Released
+03/03/2026,88029978969,Order,819-3160063-1490318,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Porto,Spain,EUR,13.18,0,0,-2.07,-6.98,-0.04,0,4.09,Released
+05/03/2026,88029978969,Order,765-8149933-8751020,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Ovar,Spain,EUR,13.18,0,0,-2.07,-6.72,-0.04,0,4.35,Released
+05/03/2026,88029978969,Order,757-9115238-4719282,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Leioa,Spain,EUR,13.18,0,0,-2.07,-6.72,-0.04,0,4.35,Released
+05/03/2026,88029978969,Transfer,,,Bank Transfer,0,amazon.es,Shopify,,Spain,EUR,0,0,0,0,0,0,-32.49,-32.49,Released
+06/03/2026,88029978969,Order,601-9825438-3883025,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,El Molar,Spain,EUR,13.18,0,0,-2.07,-6.72,-0.04,0,4.35,Released
+06/03/2026,88029978969,Order,734-4392821-7200666,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Gafanha Da Nazaré,Spain,EUR,13.18,0,0,-2.07,-6.72,-0.04,0,4.35,Released
+06/03/2026,88029978969,Order,728-1590855-3146830,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Kgs. Lyngby,Spain,EUR,13.18,1.06,0,-2.07,-7.83,-0.04,0,4.3,Released
+08/03/2026,88029978969,Refund,687-2531910-9033858,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Porto,Spain,EUR,-13.18,0,0,1.66,0,0.04,0,-11.48,Released
+09/03/2026,88029978969,Refund,937-7630561-4041279,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Manilva,Spain,EUR,-13.18,0,0,1.66,0,0.04,0,-11.48,Released
+10/03/2026,88029978969,Order,686-9171180-8311489,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.es,Amazon,A Coruña,Spain,EUR,15.66,0,0,-2.46,-3.46,-0.05,0,9.69,Released
+18/03/2026,97741670269,Adjustment,626-2475368-3003532,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Shopify,,Spain,EUR,0,0,0,0,0,0,7.88,7.88,Released
+19/03/2026,97741670269,Transfer,,,Bank Transfer,0,amazon.es,Shopify,,Spain,EUR,0,0,0,0,0,0,-32.6,-32.6,Released
+03/04/2026,86159899143,Adjustment,633-6986087-8225563,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.es,Shopify,,Spain,EUR,0,0,0,0,0,0,9.74,9.74,Released
+07/04/2026,86159899143,FBA Inventory Fee,,,FBA Storage Fee,0,amazon.es,Shopify,,Spain,EUR,0,0,0,0,0,0,-0.01,-0.01,Released
+19/04/2026,98385919337,Adjustment,916-2408714-8515591,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Shopify,,Spain,EUR,0,0,0,0,0,0,7.83,7.83,Released
+07/05/2026,81765529883,FBA Transaction Fees,,,FBA Storage Fee,0,amazon.es,Shopify,,Spain,EUR,0,0,0,0,-0.01,0,0,-0.01,Released
+11/05/2026,81765529883,Amazon Fees,,,EPR Service Fee,0,amazon.es,Shopify,,Spain,EUR,0,0,0,-29.37,0,0,0,-29.37,Released
+11/05/2026,81765529883,Amazon Fees,,,EPR Eco-Contribution,0,amazon.es,Shopify,,Spain,EUR,0,0,0,-4.72,0,0,0,-4.72,Released
+19/05/2026,81765529883,Order,681-2713705-1779038,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.es,Amazon,Piares Quelfes,Spain,EUR,15.66,1.46,0,-2.46,-5.02,-0.07,0,9.57,Released
+24/05/2026,99528335359,Adjustment,,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Shopify,,Spain,EUR,0,0,0,0,0,0,3.35,3.35,Released
+01/06/2026,99528335359,Order,751-2868214-9661369,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.es,Amazon,Madrid,Spain,EUR,15.66,0,0,-2.46,-3.51,-0.07,0,9.62,Released
+07/06/2026,89414932188,FBA Transaction Fees,,,FBA Storage Fee,0,amazon.es,Shopify,,Spain,EUR,0,0,0,0,-0.01,0,0,-0.01,Released
+30/06/2026,81100949828,Order,910-7779061-2391053,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.es,Amazon,Nueva Andalucia,Spain,EUR,15.66,0,0,-2.46,-3.51,-0.07,0,9.62,Released
+03/07/2026,91089576715,Order,552-2493658-7042693,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.es,Amazon,"Couto, Bouça",Spain,EUR,15.66,0,0,-2.46,-3.51,-0.07,0,9.62,Released
+06/07/2026,91089576715,Order,641-5900725-7604714,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.es,Amazon,Eivissa,Spain,EUR,15.66,0.13,-0.13,-2.46,-3.51,-0.07,0,9.62,Released
+23/07/2026,94406639364,Transfer,,,Bank Transfer,0,amazon.es,Shopify,,Spain,EUR,0,0,0,0,0,0,-26.58,-26.58,Released
+03/08/2026,82680383779,Order,842-3165911-2211605,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.es,Amazon,Vila Do Conde,Spain,EUR,15.66,0,0,-2.46,-3.51,-0.07,0,9.62,Released
+10/08/2026,82680383779,Order,751-9815503-1849286,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.es,Amazon,Lisboa,Spain,EUR,15.66,0,0,-2.46,-3.51,-0.07,0,9.62,Released
+18/08/2026,87136308436,Debt,,,Cross-Account Debt Adjustment,0,amazon.es,Shopify,,Spain,EUR,0,0,0,0,0,0,-25.84,-25.84,Released
+25/08/2026,87136308436,Order,734-4818422-3491401,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.es,Amazon,Charneca Da Caparica,Spain,EUR,15.66,0,0,-2.46,-3.51,-0.07,0,9.62,Released
+25/08/2026,87136308436,Order,519-3764851-3592954,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.es,Amazon,Vilamoura,Spain,EUR,15.66,1.21,0,-2.46,-4.76,-0.07,0,9.58,Released
+27/08/2026,99271614699,Order,579-3976734-6817953,9641735953,CLARK'S Oil & Wax Kit (2 Pack),1,amazon.es,Amazon,Alcalá De Guadaira,Spain,EUR,24.75,0,0,-3.89,-8.05,-0.12,0,12.69,Released
+30/08/2026,99271614699,Order,676-3939455-8629928,9641735953,CLARK'S Oil & Wax Kit (2 Pack),1,amazon.es,Amazon,Chozas De Arriba,Spain,EUR,24.75,3.3,0,-3.89,-11.37,-0.12,0,12.67,Released
+01/09/2026,99271614699,Debt,,,Cross-Account Debt Adjustment,0,amazon.es,Shopify,,Spain,EUR,0,0,0,0,0,0,-19.24,-19.24,Released
+02/09/2026,99271614699,Service Fee,,,Advertising Cost,0,amazon.es,Shopify,,Spain,EUR,0,0,0,0,0,-2.5,0,-2.5,Released
+03/09/2026,99271614699,Order,657-1189532-9136188,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.es,Amazon,Canidelo,Spain,EUR,15.66,0,0,-2.46,-3.51,-0.07,0,9.62,Released
+05/09/2026,99271614699,Order,627-3807477-6623811,9641735953,CLARK'S Oil & Wax Kit (2 Pack),1,amazon.es,Amazon,Urbanizaciones Noroeste,Spain,EUR,24.75,0,0,-3.89,-8.05,-0.12,0,12.69,Released
+09/09/2026,99271614699,Order,780-5870341-7034973,9414862184,CLARK'S Lavender Rosemary Wax 6oz,1,amazon.es,Amazon,Barcelona,Spain,EUR,16.49,0.68,-0.68,-2.59,-7.16,-0.08,0,6.66,Released
+09/09/2026,99271614699,Refund,719-8974050-6006904,9641735953,CLARK'S Oil & Wax Kit (2 Pack),1,amazon.es,Amazon,Chozas De Arriba,Spain,EUR,0,-3.3,0,0,3.32,0,0,0.02,Released
+13/09/2026,83036376983,Order,720-6062822-8033635,9511292253,CLARK'S Cutting Board Wax 6oz,1,amazon.es,Amazon,Montcada I Reixac,Spain,EUR,16.49,0,0,-2.59,-7.16,-0.08,0,6.66,Released
+14/09/2026,83036376983,Order,904-4679664-1053054,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Lisboa,Spain,EUR,13.18,0,0,-2.07,-6.82,-0.06,0,4.23,Released
+14/09/2026,83036376983,Order,558-8255524-7339084,9338679930,CLARK'S Stone & Concrete Wax 6oz,1,amazon.es,Amazon,Cájar,Spain,EUR,20.62,0,0,-3.24,-3.8,-0.1,0,13.48,Released
+14/09/2026,83036376983,Order,918-4140096-4218190,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.es,Amazon,El Morche,Spain,EUR,15.66,0,0,-2.46,-3.51,-0.07,0,9.62,Released
+15/09/2026,83036376983,Order,980-1425851-7084879,9641735953,CLARK'S Oil & Wax Kit (2 Pack),1,amazon.es,Amazon,Madrid,Spain,EUR,24.75,0,0,-3.89,-4.01,-0.12,0,16.73,Released
+16/09/2026,83036376983,Order,745-4527033-8424572,9641735953,CLARK'S Oil & Wax Kit (2 Pack),1,amazon.es,Amazon,Baguim Do Monte - Gondomar,Spain,EUR,24.75,0.34,-0.34,-3.89,-4.01,-0.12,0,16.73,Released
+17/09/2026,83036376983,Transfer,,,Bank Transfer,0,amazon.es,Shopify,,Spain,EUR,0,0,0,0,0,0,-25.84,-25.84,Released
+21/09/2026,83036376983,Order,591-6122357-4676783,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,La Línea De La Concepción,Spain,EUR,13.18,0.26,-0.26,-2.07,-6.82,-0.06,0,4.23,Released
+24/09/2026,91546245118,Order,573-7413760-7601504,9414862184,CLARK'S Lavender Rosemary Wax 6oz,1,amazon.es,Amazon,Colmenar Viejo,Spain,EUR,16.49,0,0,-2.59,-7.16,-0.08,0,6.66,Released
+24/09/2026,91546245118,Order,665-4199399-4004991,9641735953,CLARK'S Oil & Wax Kit (2 Pack),1,amazon.es,Amazon,Palma De Mallorca,Spain,EUR,24.5,0,0,-3.85,-4.01,-0.12,0,16.52,Released
+25/09/2026,91546245118,Order,557-4349759-4090198,9605309132,CLARK'S Finishing Kit (FBA2),1,amazon.es,Amazon,Pedro Muñoz,Spain,EUR,28.73,0,0,-4.52,-4.01,-0.14,0,20.06,Released
+28/09/2026,91546245118,Order,747-7985921-2226502,9605309132,CLARK'S Finishing Kit (FBA2),1,amazon.es,Amazon,Madrid,Spain,EUR,28.73,0,0,-4.52,-4.01,-0.14,0,20.06,Released
+28/09/2026,91546245118,Order,867-3378896-9336521,9605309132,CLARK'S Finishing Kit (FBA2),1,amazon.es,Amazon,Amadora,Spain,EUR,28.73,0.8,-0.8,-4.52,-4.01,-0.14,0,20.06,Released
+01/10/2026,91546245118,Transfer,,,Bank Transfer,0,amazon.es,Shopify,,Spain,EUR,0,0,0,0,0,0,-86.8,-86.8,Released
+01/10/2026,91546245118,Order,522-9256703-7345567,9414862184,CLARK'S Lavender Rosemary Wax 6oz,1,amazon.es,Amazon,Madrid,Spain,EUR,16.49,0,0,-2.59,-7.16,-0.08,0,6.66,Released
+01/10/2026,91546245118,Adjustment,,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.es,Shopify,,Spain,EUR,0,0,0,0,0,0,-9.74,-9.74,Released
+02/10/2026,91546245118,Order,963-1381598-7136126,9925765327,CLARK'S Cast Iron Seasoning Oil 12oz,1,amazon.es,Amazon,Calvià,Spain,EUR,14.83,0,0,-1.79,-7.16,-0.05,0,5.83,Released
+02/10/2026,91546245118,Service Fee,,,Advertising Cost,0,amazon.es,Shopify,,Spain,EUR,0,0,0,0,0,-28.97,0,-28.97,Released
+06/10/2026,91546245118,Order,983-2478362-4119921,9605309132,CLARK'S Finishing Kit (FBA2),1,amazon.es,Amazon,Valencia,Spain,EUR,28.73,0,0,-4.52,-4.01,-0.14,0,20.06,Released
+07/10/2026,91546245118,FBA Transaction Fees,,,FBA Storage Fee,0,amazon.es,Shopify,,Spain,EUR,0,0,0,0,-2.48,0,0,-2.48,Released
+12/10/2026,92761322891,Order,840-1626038-3982736,9309118048,CLARK'S Cutting Board Oil 12oz,3,amazon.es,Amazon,Barcelona,Spain,EUR,39.55,0,0,-6.21,-20.46,-0.19,0,12.69,Released
+13/10/2026,92761322891,Order,791-5314494-5789601,9641735953,CLARK'S Oil & Wax Kit (2 Pack),1,amazon.es,Amazon,Legazpi,Spain,EUR,24.75,0,0,-3.89,-4.01,-0.12,0,16.73,Released
+15/10/2026,92761322891,Transfer,,,Bank Transfer,0,amazon.es,Shopify,,Spain,EUR,0,0,0,0,0,0,-52.99,-52.99,Released
+15/10/2026,92761322891,Order,652-8055250-8166592,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Cartaxo,Spain,EUR,13.05,0,0,-2.05,-6.82,-0.06,0,4.12,Released
+17/10/2026,92761322891,Order,642-5141096-9556303,9925765327,CLARK'S Cast Iron Seasoning Oil 12oz,1,amazon.es,Amazon,Mazarron,Spain,EUR,14.83,0,0,-1.79,-7.16,-0.05,0,5.83,Released
+18/10/2026,92761322891,Order,973-3161025-7674578,9925765327,CLARK'S Cast Iron Seasoning Oil 12oz,1,amazon.es,Amazon,Arroyo De La Miel-Benalmadena Costa,Spain,EUR,14.83,0,0,-1.79,-7.16,-0.05,0,5.83,Released
+20/10/2026,92761322891,Order,636-1836595-4035146,9414862184,CLARK'S Lavender Rosemary Wax 6oz,1,amazon.es,Amazon,Soto De Llanera,Spain,EUR,16.49,0,0,-2.59,-7.16,-0.08,0,6.66,Released
+21/10/2026,92761322891,Order,978-3193644-1860468,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.es,Amazon,Majadahonda,Spain,EUR,15.66,0,0,-2.46,-3.51,-0.07,0,9.62,Released
+22/10/2026,95359954415,Order,881-4617976-5952781,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Madrid,Spain,EUR,13.18,0,0,-2.07,-6.82,-0.06,0,4.23,Released
+26/10/2026,95359954415,Order,571-2528693-8420366,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.es,Amazon,Santa Ponça,Spain,EUR,15.66,0,0,-2.46,-3.51,-0.07,0,9.62,Released
+28/10/2026,95359954415,Order,754-8476520-4250598,9641735953,CLARK'S Oil & Wax Kit (2 Pack),1,amazon.es,Amazon,Moscavide,Spain,EUR,24.75,1.21,-1.21,-3.89,-4.01,-0.12,0,16.73,Released
+29/10/2026,95359954415,Transfer,,,Bank Transfer,0,amazon.es,Shopify,,Spain,EUR,0,0,0,0,0,0,-61.14,-61.14,Released
+29/10/2026,95359954415,Order,981-9191681-9657472,9605309132,CLARK'S Finishing Kit (FBA2),1,amazon.es,Amazon,Gijón,Spain,EUR,28.73,0,0,-4.52,-4.01,-0.14,0,20.06,Released
+29/10/2026,95359954415,Order,677-9468200-3940451,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.es,Amazon,Chiva,Spain,EUR,15.66,0,0,-2.46,-3.51,-0.07,0,9.62,Released
+02/11/2026,95359954415,Order,957-1020177-6791598,9605309132,CLARK'S Finishing Kit (FBA2),1,amazon.es,Amazon,Las Filipinas (San Miguel De Salinas),Spain,EUR,28.73,0,0,-4.52,-4.03,-0.14,0,20.04,Released
+02/11/2026,95359954415,Service Fee,,,Advertising Cost,0,amazon.es,Shopify,,Spain,EUR,0,0,0,0,0,-12.32,0,-12.32,Released
+03/11/2026,95359954415,Order,735-9560264-4177719,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.es,Amazon,Las Filipinas (San Miguel De Salinas),Spain,EUR,15.66,0,0,-2.46,-3.53,-0.07,0,9.6,Released
+03/11/2026,95359954415,Order,784-4988704-3417414,9641735953,CLARK'S Oil & Wax Kit (2 Pack),1,amazon.es,Amazon,Gava,Spain,EUR,24.75,1.65,-1.65,-3.89,-4.03,-0.12,0,16.71,Released
+04/11/2026,95359954415,Order,544-9579776-7994367,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Cubelles,Spain,EUR,13.18,0,0,-2.07,-6.85,-0.06,0,4.2,Released
+05/11/2026,90744028754,Order,960-8155052-2432275,9605309132,CLARK'S Finishing Kit (FBA2),1,amazon.es,Amazon,Madrid,Spain,EUR,28.73,0,0,-4.52,-4.03,-0.14,0,20.04,Released
+07/11/2026,90744028754,FBA Transaction Fees,,,FBA Storage Fee,0,amazon.es,Shopify,,Spain,EUR,0,0,0,0,-8.02,0,0,-8.02,Released
+08/11/2026,90744028754,Order,625-2690400-6619297,9641735953,CLARK'S Oil & Wax Kit (2 Pack),1,amazon.es,Amazon,Árvore,Spain,EUR,24.75,0.35,-0.35,-3.89,-4.03,-0.12,0,16.71,Released
+09/11/2026,90744028754,Order,848-3070905-6957487,9605309132,CLARK'S Finishing Kit (FBA2),1,amazon.es,Amazon,Móstoles,Spain,EUR,28.73,0,0,-4.52,-4.03,-0.14,0,20.04,Released
+09/11/2026,90744028754,Order,852-9245469-1022409,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Murcia,Spain,EUR,13.18,0,0,-2.07,-6.85,-0.06,0,4.2,Released
+12/11/2026,90744028754,Transfer,,,Bank Transfer,0,amazon.es,Shopify,,Spain,EUR,0,0,0,0,0,0,-86.19,-86.19,Released
+13/11/2026,90744028754,Order,716-1401205-8190447,9338679930,CLARK'S Stone & Concrete Wax 6oz,1,amazon.es,Amazon,Muntsaratz,Spain,EUR,20.62,0,0,-3.24,-3.81,-0.1,0,13.47,Released
+16/11/2026,90744028754,Order,837-6501574-6397733,9435439677,CLARK'S Lavender Oil & Wax Kit (2 Pack),1,amazon.es,Amazon,Fuengirola,Spain,EUR,24.5,0,0,-3.85,-8.62,-0.12,0,11.91,Released
+26/11/2026,83246623176,Transfer,,,Bank Transfer,0,amazon.es,Shopify,,Spain,EUR,0,0,0,0,0,0,-104.97,-104.97,Released
+26/11/2026,83246623176,Order,786-5438198-2991950,9641735953,CLARK'S Oil & Wax Kit (2 Pack),1,amazon.es,Amazon,Marinha Grande,Spain,EUR,24.75,0,0,-3.96,-4.03,-0.12,0,16.64,Released
+29/11/2026,83246623176,Order,707-7685096-7774878,9605309132,CLARK'S Finishing Kit (FBA2),1,amazon.es,Amazon,Folgueroles,Spain,EUR,28.73,0,0,-4.52,-4.03,-0.14,0,20.04,Released
+29/11/2026,83246623176,Order,634-1613432-2990718,9414862184,CLARK'S Lavender Rosemary Wax 6oz,1,amazon.es,Amazon,Tudela,Spain,EUR,16.49,0,0,-2.59,-7.19,-0.08,0,6.63,Released
+30/11/2026,83246623176,Order,508-6655079-3080145,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.es,Amazon,Vegas Del Genil,Spain,EUR,15.66,0,0,-2.46,-3.53,-0.07,0,9.6,Released
+30/11/2026,83246623176,Order,674-9222351-8105566,9605309132,CLARK'S Finishing Kit (FBA2),1,amazon.es,Amazon,Campamento - (11314),Spain,EUR,28.73,0,0,-4.52,-4.03,-0.14,0,20.04,Released
+01/12/2026,83246623176,Order,671-8036558-6892171,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Córdoba,Spain,EUR,13.18,0,0,-2.07,-6.85,-0.06,0,4.2,Released
+01/12/2026,83246623176,Order,519-7415261-1209977,9641735953,CLARK'S Oil & Wax Kit (2 Pack),1,amazon.es,Amazon,Mijas,Spain,EUR,24.75,0,0,-3.89,-4.03,-0.12,0,16.71,Released
+02/12/2026,83246623176,Service Fee,,,Advertising Cost,0,amazon.es,Shopify,,Spain,EUR,0,0,0,0,0,-10.98,0,-10.98,Released
+02/12/2026,83246623176,Order,622-7142036-8785863,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,O Barco De Valdeorras,Spain,EUR,13.18,0.42,-0.42,-2.07,-6.85,-0.06,0,4.2,Released
+05/12/2026,93506845323,Order,675-2375362-1575861,9338679930,CLARK'S Stone & Concrete Wax 6oz,1,amazon.es,Amazon,San Roque,Spain,EUR,20.62,0,0,-3.24,-3.81,-0.1,0,13.47,Deferred
+05/12/2026,93506845323,Order,768-7235412-5283271,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.es,Amazon,Madrid,Spain,EUR,13.18,1.38,0,-2.07,-8.21,-0.06,0,4.22,Released
+05/12/2026,93506845323,Order,611-1796150-5774655,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.es,Amazon,Madrid,Spain,EUR,15.66,1.37,0,-2.46,-4.9,-0.07,0,9.6,Released
+07/12/2026,93506845323,FBA Transaction Fees,,,FBA Storage Fee,0,amazon.es,Shopify,,Spain,EUR,0,0,0,0,-6.18,0,0,-6.18,Released
+07/12/2026,93506845323,Order,805-8374333-7319170,9641735953,CLARK'S Oil & Wax Kit (2 Pack),1,amazon.es,Amazon,Alcabideche,Spain,EUR,24.75,0,0,-3.89,-4.03,-0.12,0,16.71,Deferred
+08/12/2026,93506845323,Order,768-1240627-7769780,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.es,Amazon,Viseu,Spain,EUR,15.66,0,0,-2.46,-3.53,-0.07,0,9.6,Deferred
+09/12/2026,93506845323,Order,686-9718253-7586001,9605309132,CLARK'S Finishing Kit (FBA2),1,amazon.es,Amazon,Madrid,Spain,EUR,28.73,0,0,-4.52,-4.03,-0.14,0,20.04,Deferred
+10/12/2026,93506845323,Order,953-3137293-4306734,9605309132,CLARK'S Finishing Kit (FBA2),1,amazon.es,Amazon,Porto,Spain,EUR,28.44,0,0,-4.47,-4.03,-0.13,0,19.81,Deferred
+10/12/2026,93506845323,Order,503-1203755-3034374,9414862184,CLARK'S Lavender Rosemary Wax 6oz,1,amazon.es,Amazon,El Puerto,Spain,EUR,16.49,0,0,-2.59,-7.19,-0.08,0,6.63,Deferred
+12/12/2026,93506845323,Order,516-9419309-2295528,9999894453,CLARK'S Lavender Finishing Kit (4 Pack),1,amazon.es,Amazon,Sant Cugat Del Vallès,Spain,EUR,35.5,0,0,-5.58,-4.03,-0.17,0,25.72,Deferred
+13/12/2026,93506845323,Order,666-6877954-1011582,9605309132,CLARK'S Finishing Kit (FBA2),1,amazon.es,Amazon,Sever Do Vouga,Spain,EUR,28.73,0.22,-0.22,-4.52,-4.03,-0.14,0,20.04,Deferred
+14/12/2026,93506845323,Order,545-8737228-4524384,9414862184,CLARK'S Lavender Rosemary Wax 6oz,1,amazon.es,Amazon,Bosc De La Batlloria,Spain,EUR,16.49,0,0,-2.59,-7.19,-0.08,0,6.63,Deferred

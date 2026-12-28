@@ -1,0 +1,16 @@
+﻿date/time,settlement id,type,order id,sku,description,quantity,marketplace,fulfillment,order city,Country,Currency,product sales,shipping credits,promotional rebates,selling fees,fba fees,other transaction fees,other,total,Transaction Status
+07/01/2026,82276169517,Order,721-8872187-1380154,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.pl,Amazon,Ruda Śląska,Poland,PLN,63.45,0,0,-4.57,-30.83,0,0,28.05,Released
+09/01/2026,82276169517,Order,748-6378374-1049462,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.pl,Amazon,Gdańsk,Poland,PLN,61.9,2.44,-2.44,-4.57,-30.83,0,0,26.5,Released
+24/01/2026,84026736284,Transfer,,,Bank Transfer,0,amazon.pl,Shopify,,Poland,PLN,0,0,0,0,0,0,-54.55,-54.55,Released
+16/09/2026,87335202848,Order,654-4751739-8602694,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.pl,Amazon,Gdańsk,Poland,PLN,36.37,0,0,-2.68,-1.94,0,0,31.75,Released
+27/09/2026,92202260022,Order,960-4767853-4851936,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.pl,Amazon,Warszawa,Poland,PLN,36.49,0,0,-2.69,-2.39,0,0,31.41,Released
+03/10/2026,92202260022,Transfer,,,Bank Transfer,0,amazon.pl,Shopify,,Poland,PLN,0,0,0,0,0,0,-31.75,-31.75,Released
+17/10/2026,91580559585,Transfer,,,Bank Transfer,0,amazon.pl,Shopify,,Poland,PLN,0,0,0,0,0,0,-31.41,-31.41,Released
+21/10/2026,91580559585,Order,612-7006179-9741395,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.pl,Amazon,Przemyśl,Poland,PLN,37.16,0,0,-2.74,-2.39,0,0,32.03,Released
+29/10/2026,86647223021,Order,679-8309119-5437690,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.pl,Amazon,Gdynia,Poland,PLN,37.64,0,0,-2.78,-2.38,0,0,32.48,Released
+30/10/2026,86647223021,Order,631-6766548-8095988,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.pl,Amazon,Rzeszów,Poland,PLN,37.64,0,0,-2.78,-2.39,0,0,32.47,Released
+14/11/2026,91812365944,Transfer,,,Bank Transfer,0,amazon.pl,Shopify,,Poland,PLN,0,0,0,0,0,0,-96.98,-96.98,Released
+23/11/2026,93639497005,Order,889-8621316-7737746,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.pl,Amazon,Łódź,Poland,PLN,38.05,0,0,-2.81,-2.4,0,0,32.84,Released
+28/11/2026,93639497005,Order,654-1753458-2550666,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.pl,Amazon,Jasło,Poland,PLN,38.23,2.1,-2.1,-2.82,-2.4,0,0,33.01,Released
+28/11/2026,93639497005,Order,980-2623719-8322334,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.pl,Amazon,Malbork,Poland,PLN,38.23,0,0,-2.82,-2.4,0,0,33.01,Released
+07/12/2026,99285996753,Order,574-3834431-7671977,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.pl,Amazon,Gliwice,Poland,PLN,38.17,0,0,-2.82,-2.4,0,0,32.95,Released

@@ -1,0 +1,60 @@
+﻿date/time,settlement id,type,order id,sku,description,quantity,marketplace,fulfillment,order city,Country,Currency,product sales,shipping credits,promotional rebates,selling fees,fba fees,other transaction fees,other,total,Transaction Status
+01/01/2026,84529968577,Service Fee,,,Subscription Fee,0,amazon.com.mx,Shopify,,Mexico,MXN,0,0,0,0,0,0,-193.13,-193.13,Released
+01/01/2026,84529968577,Debt,,,Settlement Debt Adjustment,0,amazon.com.mx,Shopify,,Mexico,MXN,0,0,0,0,0,0,149.79,149.79,Released
+04/01/2026,84529968577,Order,885-3346130-2134373,9258336161,CLARK'S Alkaline Water Filter PH001,3,amazon.com.mx,Amazon,Ciudad De Mexico,Mexico,MXN,1231.74,0,0,-184.75,-526.89,0,0,520.10,Released
+19/01/2026,99369032168,Transfer,,,Bank Transfer,0,amazon.com.mx,Shopify,,Mexico,MXN,0,0,0,0,0,0,-494.09,-494.09,Released
+01/02/2026,82291596636,Service Fee,,,Subscription Fee,0,amazon.com.mx,Shopify,,Mexico,MXN,0,0,0,0,0,0,-190.67,-190.67,Released
+08/02/2026,82291596636,Order,522-1753867-1674622,9258336161,CLARK'S Alkaline Water Filter PH001,1,amazon.com.mx,Amazon,Ciudad De Mexico,Mexico,MXN,410.58,0,0,-61.58,-167.48,0,0,181.52,Released
+12/02/2026,83251386292,Order,868-8633834-7910934,9258336161,CLARK'S Alkaline Water Filter PH001,1,amazon.com.mx,Amazon,Cabo San Lucas,Mexico,MXN,410.58,0,0,-61.58,-167.48,0,0,181.52,Released
+12/02/2026,83251386292,Order,852-5089470-9760702,9258336161,CLARK'S Alkaline Water Filter PH001,1,amazon.com.mx,Amazon,Ciudad De Mexico,Mexico,MXN,410.58,0,0,-61.58,-167.48,0,0,181.52,Released
+18/02/2026,83251386292,Order,636-3269562-6605311,9240000941,CLARK'S pH VITALITY Ionizer Pitcher,2,amazon.com.mx,Amazon,Cancun,Mexico,MXN,2387.88,0,0,-537.28,-408.18,0,0,1442.42,Released
+18/02/2026,83251386292,Order,554-3213621-8503474,9240000941,CLARK'S pH VITALITY Ionizer Pitcher,1,amazon.com.mx,Amazon,Cancun,Mexico,MXN,1193.94,0,0,0,-204.09,0,0,989.85,Released
+27/02/2026,89214675198,Order,769-8630602-2172191,9258336161,CLARK'S Alkaline Water Filter PH001,1,amazon.com.mx,Amazon,Cuernavaca,Mexico,MXN,410.58,0,0,-184.75,-167.48,0,0,58.35,Released
+27/02/2026,89214675198,Order,746-1202541-6040815,9258336161,CLARK'S Alkaline Water Filter PH001,2,amazon.com.mx,Amazon,Cuernavaca,Mexico,MXN,821.16,0,0,0,-334.96,0,0,486.20,Released
+01/03/2026,89214675198,Service Fee,,,Subscription Fee,0,amazon.com.mx,Shopify,,Mexico,MXN,0,0,0,0,0,0,-30.16,-30.16,Released
+02/03/2026,89214675198,Transfer,,,Bank Transfer,0,amazon.com.mx,Shopify,,Mexico,MXN,0,0,0,0,0,0,-2663.33,-2663.33,Released
+10/03/2026,89214675198,Order,627-3465591-7202164,9258336161,CLARK'S Alkaline Water Filter PH001,1,amazon.com.mx,Amazon,Puerto Vallarta,Mexico,MXN,410.58,0,0,-184.75,-167.48,0,0,58.35,Released
+10/03/2026,89214675198,Order,748-4148685-4374480,9258336161,CLARK'S Alkaline Water Filter PH001,2,amazon.com.mx,Amazon,Puerto Vallarta,Mexico,MXN,821.16,0,0,0,-334.96,0,0,486.20,Released
+16/03/2026,97508058813,Transfer,,,Bank Transfer,0,amazon.com.mx,Shopify,,Mexico,MXN,0,0,0,0,0,0,-663.23,-663.23,Released
+16/03/2026,97508058813,Order,781-5591658-5078628,9258336161,CLARK'S Alkaline Water Filter PH001,1,amazon.com.mx,Amazon,Ciudad De Mexico,Mexico,MXN,410.58,0,0,-123.17,-167.48,0,0,119.93,Released
+16/03/2026,97508058813,Order,599-3085209-5960333,9258336161,CLARK'S Alkaline Water Filter PH001,1,amazon.com.mx,Amazon,Ciudad De Mexico,Mexico,MXN,410.58,0,0,0,-167.48,0,0,243.10,Released
+21/03/2026,97508058813,Order,700-2040867-6871475,9258336161,CLARK'S Alkaline Water Filter PH001,2,amazon.com.mx,Amazon,Ciudad Apodaca,Mexico,MXN,821.16,0,0,-123.17,-334.96,0,0,363.03,Released
+30/03/2026,99770326246,Transfer,,,Bank Transfer,0,amazon.com.mx,Shopify,,Mexico,MXN,0,0,0,0,0,0,-907.58,-907.58,Released
+01/04/2026,99770326246,Service Fee,,,Subscription Fee,0,amazon.com.mx,Shopify,,Mexico,MXN,0,0,0,0,0,0,-30.52,-30.52,Released
+13/04/2026,81807310767,Transfer,,,Bank Transfer,0,amazon.com.mx,Shopify,,Mexico,MXN,0,0,0,0,0,0,-296.21,-296.21,Released
+15/04/2026,81807310767,Order,580-7012025-4101673,9258336161,CLARK'S Alkaline Water Filter PH001,1,amazon.com.mx,Amazon,Ciudad De Mexico,Mexico,MXN,410.58,0,0,-61.58,-167.48,0,0,181.52,Released
+27/04/2026,99089125834,Transfer,,,Bank Transfer,0,amazon.com.mx,Shopify,,Mexico,MXN,0,0,0,0,0,0,-208.74,-208.74,Released
+01/05/2026,99089125834,Service Fee,,,Subscription Fee,0,amazon.com.mx,Shopify,,Mexico,MXN,0,0,0,0,0,0,-30.06,-30.06,Released
+01/05/2026,99089125834,Order,773-4817791-4373819,9258336161,CLARK'S Alkaline Water Filter PH001,1,amazon.com.mx,Amazon,San Miguel De Allende,Mexico,MXN,410.58,85.82,-85.82,-61.58,-173.34,0,0,175.66,Released
+03/05/2026,99089125834,Order,969-3520078-1822333,9258336161,CLARK'S Alkaline Water Filter PH001,1,amazon.com.mx,Amazon,Ciudad De Mexico,Mexico,MXN,410.58,0,0,-61.58,-173.34,0,0,175.66,Released
+24/05/2026,80997092462,Order,835-2965965-1169848,9258336161,CLARK'S Alkaline Water Filter PH001,3,amazon.com.mx,Amazon,Apatzingan De La Constitucion,Mexico,MXN,1231.74,0,0,-184.75,-520.03,0,0,526.96,Released
+25/05/2026,80997092462,Transfer,,,Bank Transfer,0,amazon.com.mx,Shopify,,Mexico,MXN,0,0,0,0,0,0,-312.77,-312.77,Released
+01/06/2026,80997092462,Service Fee,,,Subscription Fee,0,amazon.com.mx,Shopify,,Mexico,MXN,0,0,0,0,0,0,-191.70,-191.70,Released
+08/06/2026,97318856157,Transfer,,,Bank Transfer,0,amazon.com.mx,Shopify,,Mexico,MXN,0,0,0,0,0,0,-326.48,-326.48,Released
+23/06/2026,85533341203,Order,786-1064939-1858474,9258336161,CLARK'S Alkaline Water Filter PH001,1,amazon.com.mx,Amazon,Playa Del Carmen,Mexico,MXN,410.58,85.82,-85.82,-61.58,-173.34,0,0,175.66,Released
+01/07/2026,85533341203,Service Fee,,,Subscription Fee,0,amazon.com.mx,Shopify,,Mexico,MXN,0,0,0,0,0,0,-193.85,-193.85,Released
+14/07/2026,89124307983,Order,630-4247782-4720340,9258336161,CLARK'S Alkaline Water Filter PH001,1,amazon.com.mx,Amazon,Lerdo De Tejada,Mexico,MXN,410.58,0,0,-61.58,-173.34,0,0,175.66,Released
+01/08/2026,80256926127,Service Fee,,,Subscription Fee,0,amazon.com.mx,Shopify,,Mexico,MXN,0,0,0,0,0,0,-192.03,-192.03,Released
+03/08/2026,80256926127,Transfer,,,Bank Transfer,0,amazon.com.mx,Shopify,,Mexico,MXN,0,0,0,0,0,0,-175.04,-175.04,Released
+13/08/2026,89492703969,Debt,,,Settlement Debt Adjustment,0,amazon.com.mx,Shopify,,Mexico,MXN,0,0,0,0,0,0,183.25,183.25,Released
+27/08/2026,85914346983,Order,688-5509447-4770082,9258336161,CLARK'S Alkaline Water Filter PH001,1,amazon.com.mx,Amazon,Torreon,Mexico,MXN,410.58,0,0,-61.58,-173.34,0,0,175.66,Released
+01/09/2026,85914346983,Service Fee,,,Subscription Fee,0,amazon.com.mx,Shopify,,Mexico,MXN,0,0,0,0,0,0,-190.52,-190.52,Released
+02/09/2026,85914346983,Order,509-3707614-2297829,9258336161,CLARK'S Alkaline Water Filter PH001,1,amazon.com.mx,Amazon,Ciudad De Mexico,Mexico,MXN,410.58,0,0,-61.58,-173.34,0,0,175.66,Released
+21/09/2026,88861558848,Order,772-6206976-3569108,9258336161,CLARK'S Alkaline Water Filter PH001,1,amazon.com.mx,Amazon,León De Los Aldama,Mexico,MXN,410.58,0,0,-61.58,-173.34,0,0,175.66,Released
+28/09/2026,93214998643,Transfer,,,Bank Transfer,0,amazon.com.mx,Shopify,,Mexico,MXN,0,0,0,0,0,0,-160.80,-160.80,Released
+01/10/2026,93214998643,Service Fee,,,Subscription Fee,0,amazon.com.mx,Shopify,,Mexico,MXN,0,0,0,0,0,0,-195.34,-195.34,Released
+08/10/2026,83848139483,Order,817-1651741-9803147,9258336161,CLARK'S Alkaline Water Filter PH001,2,amazon.com.mx,Amazon,Ciudad De Mexico,Mexico,MXN,821.16,0,0,-123.17,-346.68,0,0,351.31,Released
+26/10/2026,81259637454,Transfer,,,Bank Transfer,0,amazon.com.mx,Shopify,,Mexico,MXN,0,0,0,0,0,0,-314.06,-314.06,Released
+29/10/2026,81259637454,Order,503-8085709-7650191,9258336161,CLARK'S Alkaline Water Filter PH001,1,amazon.com.mx,Amazon,San Miguel De Allende,Mexico,MXN,410.58,85.82,-85.82,-61.58,-181.78,0,0,167.22,Released
+01/11/2026,81259637454,Service Fee,,,Subscription Fee,0,amazon.com.mx,Shopify,,Mexico,MXN,0,0,0,0,0,0,-195.95,-195.95,Released
+06/11/2026,94788202472,Order,996-6006160-6559911,9258336161,CLARK'S Alkaline Water Filter PH001,1,amazon.com.mx,Amazon,Guanajuato,Mexico,MXN,410.58,0,0,-123.17,-181.78,0,0,105.63,Released
+06/11/2026,94788202472,Order,925-3495851-9958007,9258336161,CLARK'S Alkaline Water Filter PH001,1,amazon.com.mx,Amazon,Guanajuato,Mexico,MXN,410.58,0,0,0,-181.78,0,0,228.80,Released
+13/11/2026,94788202472,Order,731-5893523-1397675,9258336161,CLARK'S Alkaline Water Filter PH001,1,amazon.com.mx,Amazon,Monterrey,Mexico,MXN,410.58,0,0,-61.58,-181.78,0,0,167.22,Released
+14/11/2026,94788202472,Order,860-7559294-3743500,9258336161,CLARK'S Alkaline Water Filter PH001,3,amazon.com.mx,Amazon,Ciudad De Mexico,Mexico,MXN,1231.74,0,0,-184.75,-545.33,0,0,501.66,Released
+22/11/2026,92371280714,Order,718-3845242-8129202,9258336161,CLARK'S Alkaline Water Filter PH001,1,amazon.com.mx,Amazon,Ciudad Apodaca,Mexico,MXN,410.58,0,0,-123.17,-181.78,0,0,105.63,Released
+22/11/2026,92371280714,Order,999-2690603-6067789,9258336161,CLARK'S Alkaline Water Filter PH001,1,amazon.com.mx,Amazon,Ciudad Apodaca,Mexico,MXN,410.58,0,0,0,-181.78,0,0,228.80,Released
+23/11/2026,92371280714,Transfer,,,Bank Transfer,0,amazon.com.mx,Shopify,,Mexico,MXN,0,0,0,0,0,0,-323.27,-323.27,Released
+27/11/2026,92371280714,Order,957-9754760-3747639,9258336161,CLARK'S Alkaline Water Filter PH001,1,amazon.com.mx,Amazon,Toluca De Lerdo,Mexico,MXN,410.58,85.82,-85.82,-61.58,-181.78,0,0,167.22,Released
+01/12/2026,92371280714,Service Fee,,,Subscription Fee,0,amazon.com.mx,Shopify,,Mexico,MXN,0,0,0,0,0,0,-200.17,-200.17,Released
+07/12/2026,93523963569,Transfer,,,Bank Transfer,0,amazon.com.mx,Shopify,,Mexico,MXN,0,0,0,0,0,0,-803.14,-803.14,Released
+13/12/2026,93523963569,Order,846-7804764-1914804,9258336161,CLARK'S Alkaline Water Filter PH001,1,amazon.com.mx,Amazon,Ciudad De Mexico,Mexico,MXN,410.58,0,0,-61.58,-181.78,0,0,167.22,Released

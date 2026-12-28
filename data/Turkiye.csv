@@ -1,0 +1,48 @@
+﻿date/time,settlement id,type,order id,sku,description,quantity,marketplace,fulfillment,order city,Country,Currency,product sales,shipping credits,promotional rebates,selling fees,fba fees,other transaction fees,other,total,Transaction Status
+01/01/2026,96657226165,Debt,,,Settlement Debt Adjustment,0,amazon.com.tr,Shopify,,Turkiye,TRY,0,0,0,0,0,0,40,40,Released
+02/01/2026,96657226165,Order,533-5979680-1687621,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.com.tr,Amazon,İzmir,Turkiye,TRY,218.24,134.63,0,-28.81,-565.77,0,0,-241.71,Released
+02/01/2026,96657226165,Debt,,,Settlement Debt Adjustment,0,amazon.com.tr,Shopify,,Turkiye,TRY,0,0,0,0,0,0,80,80,Released
+03/01/2026,96657226165,Order,921-3428761-3013451,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.com.tr,Amazon,İstanbul,Turkiye,TRY,218.24,134.63,0,-28.81,-565.77,0,0,-241.71,Released
+03/01/2026,96657226165,Order,647-9143344-7090568,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.com.tr,Amazon,Reyhanlı,Turkiye,TRY,218.24,144.94,0,-28.81,-574.44,0,0,-240.07,Released
+03/01/2026,96657226165,Order,674-4119216-9419955,9309118048,CLARK'S Cutting Board Oil 12oz,2,amazon.com.tr,Amazon,Kocaeli,Turkiye,TRY,436.48,0,0,-57.62,-905.28,0,0,-526.42,Released
+03/01/2026,96657226165,Debt,,,Settlement Debt Adjustment,0,amazon.com.tr,Shopify,,Turkiye,TRY,0,0,0,0,0,0,160,160,Released
+04/01/2026,96657226165,Debt,,,Settlement Debt Adjustment,0,amazon.com.tr,Shopify,,Turkiye,TRY,0,0,0,0,0,0,320,320,Released
+05/01/2026,96657226165,Order,570-2180458-5855795,9309118048,CLARK'S Cutting Board Oil 12oz,2,amazon.com.tr,Amazon,Kocaeli,Turkiye,TRY,436.48,0,0,-57.62,-905.28,0,0,-526.42,Released
+05/01/2026,96657226165,Refund,554-6276262-8263234,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.com.tr,Amazon,Ankara,Turkiye,TRY,-218.24,-134.63,0,28.81,113.13,0,0,-210.93,Released
+05/01/2026,96657226165,Refund,571-2309573-9995889,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.com.tr,Amazon,Bursa,Turkiye,TRY,-218.24,-134.63,0,28.81,113.13,0,0,-210.93,Released
+05/01/2026,96657226165,Debt,,,Settlement Debt Adjustment,0,amazon.com.tr,Shopify,,Turkiye,TRY,0,0,0,0,0,0,640,640,Released
+06/01/2026,96657226165,Debt,,,Settlement Debt Adjustment,0,amazon.com.tr,Shopify,,Turkiye,TRY,0,0,0,0,0,0,577.97,577.97,Released
+06/01/2026,96657226165,Debt,,,Settlement Debt Adjustment,0,amazon.com.tr,Shopify,,Turkiye,TRY,0,0,0,0,0,0,406.08,406.08,Released
+06/01/2026,96657226165,Debt,,,Settlement Debt Adjustment,0,amazon.com.tr,Shopify,,Turkiye,TRY,0,0,0,0,0,0,295.95,295.95,Released
+07/01/2026,96657226165,Order,765-8491663-8424487,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.com.tr,Amazon,Muğla,Turkiye,TRY,218.24,134.63,0,-28.81,-565.77,0,0,-241.71,Released
+07/01/2026,96657226165,Debt,,,Settlement Debt Adjustment,0,amazon.com.tr,Shopify,,Turkiye,TRY,0,0,0,0,0,0,230.47,230.47,Released
+07/01/2026,96657226165,Debt,,,Settlement Debt Adjustment,0,amazon.com.tr,Shopify,,Turkiye,TRY,0,0,0,0,0,0,266.61,266.61,Released
+07/01/2026,96657226165,Debt,,,Settlement Debt Adjustment,0,amazon.com.tr,Shopify,,Turkiye,TRY,0,0,0,0,0,0,236.36,236.36,Released
+07/01/2026,96657226165,Debt,,,Settlement Debt Adjustment,0,amazon.com.tr,Shopify,,Turkiye,TRY,0,0,0,0,0,0,147.68,147.68,Released
+07/01/2026,96657226165,Debt,,,Settlement Debt Adjustment,0,amazon.com.tr,Shopify,,Turkiye,TRY,0,0,0,0,0,0,121.78,121.78,Released
+07/01/2026,96657226165,Debt,,,Settlement Debt Adjustment,0,amazon.com.tr,Shopify,,Turkiye,TRY,0,0,0,0,0,0,357.57,357.57,Released
+07/01/2026,96657226165,Debt,,,Settlement Debt Adjustment,0,amazon.com.tr,Shopify,,Turkiye,TRY,0,0,0,0,0,0,414.41,414.41,Released
+08/01/2026,96657226165,Order,883-5987275-7409803,9309118048,CLARK'S Cutting Board Oil 12oz,2,amazon.com.tr,Amazon,Gaziantep,Turkiye,TRY,436.48,0,0,-57.62,-905.28,0,0,-526.42,Released
+08/01/2026,96657226165,Order,643-9746146-6078385,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.com.tr,Amazon,İstanbul,Turkiye,TRY,218.24,134.63,0,-28.81,-565.77,0,0,-241.71,Released
+08/01/2026,96657226165,Order,815-4447945-7620912,9309118048,CLARK'S Cutting Board Oil 12oz,2,amazon.com.tr,Amazon,İstanbul,Turkiye,TRY,436.48,0,0,-57.62,-905.28,0,0,-526.42,Released
+10/01/2026,96657226165,Order,627-9626290-6121404,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.com.tr,Amazon,İstanbul,Turkiye,TRY,218.24,134.63,0,-28.81,-565.77,0,0,-241.71,Released
+10/01/2026,96657226165,Order,738-2454844-8154399,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.com.tr,Amazon,Eskişehir,Turkiye,TRY,218.24,134.63,0,-28.81,-565.77,0,0,-241.71,Released
+11/01/2026,96657226165,Refund,600-1338678-1273982,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.com.tr,Amazon,İstanbul,Turkiye,TRY,-218.24,0,0,28.81,0,0,0,-189.43,Released
+12/01/2026,96657226165,Order,755-6907636-6829956,9309118048,CLARK'S Cutting Board Oil 12oz,2,amazon.com.tr,Amazon,Bursa,Turkiye,TRY,436.48,0,0,-57.62,-905.28,0,0,-526.42,Released
+12/01/2026,96657226165,Order,957-8695975-1804596,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.com.tr,Amazon,Eskişehir,Turkiye,TRY,218.24,134.63,0,-28.81,-565.77,0,0,-241.71,Released
+12/01/2026,96657226165,Order,786-7912592-8903216,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.com.tr,Amazon,Ankara,Turkiye,TRY,218.24,134.63,0,-28.81,-565.77,0,0,-241.71,Released
+12/01/2026,96657226165,Order,988-9337927-2802280,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.com.tr,Amazon,İzmir,Turkiye,TRY,218.24,134.63,0,-28.81,-565.77,0,0,-241.71,Released
+14/01/2026,96657226165,Order,648-9960662-2367453,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.com.tr,Amazon,İzmir,Turkiye,TRY,218.24,134.63,0,-28.81,-565.77,0,0,-241.71,Released
+14/01/2026,96657226165,Order,734-4155575-6843955,9309118048,CLARK'S Cutting Board Oil 12oz,2,amazon.com.tr,Amazon,Kocaeli,Turkiye,TRY,436.48,0,0,-57.62,-905.28,0,0,-526.42,Released
+14/01/2026,96657226165,Order,791-5416540-6133799,9309118048,CLARK'S Cutting Board Oil 12oz,2,amazon.com.tr,Amazon,Istanbul,Turkiye,TRY,436.48,0,0,-57.62,-905.28,0,0,-526.42,Released
+15/01/2026,82724134774,Order,603-9960197-8427809,9309118048,CLARK'S Cutting Board Oil 12oz,2,amazon.com.tr,Amazon,Şanlıurfa,Turkiye,TRY,436.48,0,0,-57.62,-905.28,0,0,-526.42,Released
+16/01/2026,82724134774,Debt,,,Settlement Debt Adjustment,0,amazon.com.tr,Shopify,,Turkiye,TRY,0,0,0,0,0,0,1534.62,1534.62,Released
+16/01/2026,82724134774,Order,610-8833786-7715324,9309118048,CLARK'S Cutting Board Oil 12oz,2,amazon.com.tr,Amazon,İstanbul,Turkiye,TRY,436.48,0,0,-57.62,-905.28,0,0,-526.42,Released
+19/01/2026,82724134774,Order,704-3719457-8814496,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.com.tr,Amazon,Mardin,Turkiye,TRY,218.24,134.63,0,-28.81,-565.77,0,0,-241.71,Released
+20/01/2026,82724134774,Order,969-2254887-7537195,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.com.tr,Amazon,Manisa,Turkiye,TRY,218.24,134.63,0,-28.81,-565.77,0,0,-241.71,Released
+30/01/2026,99926403270,Debt,,,Settlement Debt Adjustment,0,amazon.com.tr,Shopify,,Turkiye,TRY,0,0,0,0,0,0,3069.24,3069.24,Released
+31/01/2026,99926403270,Debt,,,Settlement Debt Adjustment,0,amazon.com.tr,Shopify,,Turkiye,TRY,0,0,0,0,0,0,5398.92,5398.92,Released
+15/02/2026,84232970665,Debt,,,Settlement Debt Adjustment,0,amazon.com.tr,Shopify,,Turkiye,TRY,0,0,0,0,0,0,384.07,384.07,Released
+16/02/2026,84232970665,Debt,,,Settlement Debt Adjustment,0,amazon.com.tr,Shopify,,Turkiye,TRY,0,0,0,0,0,0,384.06,384.06,Released
+08/07/2026,85985764593,Refund,686-6168304-6335429,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.com.tr,Amazon,Manisa,Turkiye,TRY,0,0,0,0,0,0,0,0,Released
+27/07/2026,84285296174,Adjustment,850-4652078-3447509,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.com.tr,Shopify,,Turkiye,TRY,0,0,0,0,0,0,174.23,174.23,Released

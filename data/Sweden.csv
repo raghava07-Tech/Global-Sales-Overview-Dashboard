@@ -1,0 +1,19 @@
+﻿date/time,settlement id,type,order id,sku,description,quantity,marketplace,fulfillment,order city,Country,Currency,product sales,shipping credits,promotional rebates,selling fees,fba fees,other transaction fees,other,total,Transaction Status
+06/01/2026,93318685900,Order,967-9024125-2023956,9708626902,CLARK'S Round Oil & Wax Applicator,1,amazon.se,Amazon,Stockholm,Sweden,SEK,186.8,0,0,-30.36,-47.00,0,0,109.44,Released
+09/01/2026,93318685900,Transfer,,,Bank Transfer,0,amazon.se,Shopify,,Sweden,SEK,0,0,0,0,0,0,-89.87,-89.87,Released
+12/01/2026,93318685900,Order,573-3179358-5595221,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.se,Amazon,Valdemarsvik,Sweden,SEK,163.43,0,0,-26.56,-42.30,0,0,94.57,Released
+23/01/2026,98025546885,Transfer,,,Bank Transfer,0,amazon.se,Shopify,,Sweden,SEK,0,0,0,0,0,0,-289.18,-289.18,Released
+06/02/2026,85820954592,Transfer,,,Bank Transfer,0,amazon.se,Shopify,,Sweden,SEK,0,0,0,0,0,0,-94.57,-94.57,Released
+03/03/2026,89164804995,Order,679-9942883-7099267,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.se,Amazon,Västerås,Sweden,SEK,163.43,0,0,-26.56,-43.34,0,0,93.53,Released
+06/03/2026,89164804995,Order,739-8636464-1854764,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.se,Amazon,Sollentuna,Sweden,SEK,163.43,0,0,-26.56,-40.84,0,0,96.03,Released
+20/03/2026,92534131551,Transfer,,,Bank Transfer,0,amazon.se,Shopify,,Sweden,SEK,0,0,0,0,0,0,-189.56,-189.56,Released
+11/09/2026,82053125918,Order,865-2954128-2905071,9925765327,CLARK'S Cast Iron Seasoning Oil 12oz,1,amazon.se,Amazon,Torslanda,Sweden,SEK,177.79,0,0,-33.34,-43.87,0,0,100.58,Released
+28/09/2026,83644214672,Order,921-7460565-3691372,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.se,Amazon,Stockholm,Sweden,SEK,163.43,0,0,-26.56,-41.45,0,0,95.42,Released
+30/09/2026,83644214672,Order,647-5214958-4876531,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.se,Amazon,Nykvarn,Sweden,SEK,163.43,0,0,-26.56,-41.45,0,0,95.42,Released
+02/10/2026,83644214672,Transfer,,,Bank Transfer,0,amazon.se,Shopify,,Sweden,SEK,0,0,0,0,0,0,-100.58,-100.58,Released
+05/10/2026,83644214672,Order,842-8392440-4217025,9309118048,CLARK'S Cutting Board Oil 12oz,3,amazon.se,Amazon,Stockholm,Sweden,SEK,490.3,0,0,-79.68,-124.36,0,0,286.26,Released
+05/10/2026,83644214672,Order,595-7890500-3508809,9641735953,CLARK'S Oil & Wax Kit (2 Pack),1,amazon.se,Amazon,Stockholm,Sweden,SEK,260.93,0,0,-16.31,-48.91,0,0,195.71,Released
+16/10/2026,97441772630,Transfer,,,Bank Transfer,0,amazon.se,Shopify,,Sweden,SEK,0,0,0,0,0,0,-190.84,-190.84,Released
+30/10/2026,90109737734,Transfer,,,Bank Transfer,0,amazon.se,Shopify,,Sweden,SEK,0,0,0,0,0,0,-481.97,-481.97,Released
+16/11/2026,83920695857,Order,779-8372215-9677284,9925765327,CLARK'S Cast Iron Seasoning Oil 12oz,1,amazon.se,Amazon,Mantorp Sweden,Sweden,SEK,177.79,0,0,-33.34,-44.08,0,0,100.37,Released
+26/11/2026,91251035299,Order,778-9409339-7273970,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.se,Amazon,Höllviken,Sweden,SEK,163.43,0,0,-26.56,-41.66,0,0,95.21,Released

@@ -1,0 +1,31 @@
+{
+  "name": "Dark Marketplace Analytics",
+  "background": "#161B33",
+  "foreground": "#FFFFFF",
+  "tableAccent": "#4DA6FF",
+  "dataColors": [
+    "#4DA6FF",
+    "#00CFE8",
+    "#28C76F",
+    "#FF9F43",
+    "#EA5455",
+    "#9E95F5",
+    "#FFD166",
+    "#06D6A0",
+    "#F72585",
+    "#7209B7"
+  ],
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#1E2547" } }, "transparency": 0 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#2E3866" } }, "radius": 8 }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#161B33" } }, "transparency": 0 }]
+      }
+    }
+  }
+}

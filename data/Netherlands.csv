@@ -1,0 +1,27 @@
+﻿date/time,settlement id,type,order id,sku,description,quantity,marketplace,fulfillment,order city,Country,Currency,product sales,shipping credits,promotional rebates,selling fees,fba fees,other transaction fees,other,total,Transaction Status
+16/03/2026,87987678101,Order,699-4477197-2290099,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.nl,Amazon,Amsterdam,Netherlands,EUR,15.66,2.47,-2.47,-2.46,-3.27,0,0,9.93,Released
+09/04/2026,87100958280,Transfer,,,Bank Transfer,0,amazon.nl,Shopify,,Netherlands,EUR,0,0,0,0,0,0,-9.93,-9.93,Released
+08/09/2026,92394110232,Order,723-2449471-9812243,9338679930,CLARK'S Stone & Concrete Wax 6oz,1,amazon.nl,Amazon,Amsterdam,Netherlands,EUR,20.62,0.82,-0.82,-3.74,-3.56,0,0,13.32,Released
+11/09/2026,84624478845,Order,710-7560597-5181812,9338679930,CLARK'S Stone & Concrete Wax 6oz,1,amazon.nl,Amazon,Amsterdam,Netherlands,EUR,20.62,0.25,-0.25,-3.74,-3.56,0,0,13.32,Released
+18/09/2026,84624478845,Order,773-4239660-6291307,9605309132,CLARK'S Finishing Kit (FBA2),1,amazon.nl,Amazon,Kampen,Netherlands,EUR,30.12,0.83,-0.83,-1.82,-4.09,0,0,24.21,Released
+21/09/2026,84624478845,Order,823-8077687-4107620,9925765327,CLARK'S Cast Iron Seasoning Oil 12oz,1,amazon.nl,Amazon,Bilthoven,Netherlands,EUR,14.83,0.11,-0.11,-2.69,-3.69,0,0,8.45,Released
+21/09/2026,84624478845,Order,926-7180980-1760385,9338679930,CLARK'S Stone & Concrete Wax 6oz,1,amazon.nl,Amazon,Velsen-Zuid,Netherlands,EUR,20.62,0,0,-3.74,-3.56,0,0,13.32,Released
+24/09/2026,87776630955,Transfer,,,Bank Transfer,0,amazon.nl,Shopify,,Netherlands,EUR,0,0,0,0,0,0,-26.64,-26.64,Released
+28/09/2026,87776630955,Order,575-4338900-5984243,9338679930,CLARK'S Stone & Concrete Wax 6oz,1,amazon.nl,Amazon,Zwaanshoek,Netherlands,EUR,20.62,2.47,-2.47,-3.74,-3.56,0,0,13.32,Released
+08/10/2026,88502844690,Transfer,,,Bank Transfer,0,amazon.nl,Shopify,,Netherlands,EUR,0,0,0,0,0,0,-45.98,-45.98,Released
+14/10/2026,88502844690,Order,651-2825712-9456601,9511292253,CLARK'S Cutting Board Wax 6oz,1,amazon.nl,Amazon,Zuidland,Netherlands,EUR,16.49,0,0,-1,-3.32,0,0,12.17,Released
+22/10/2026,94987660347,Transfer,,,Bank Transfer,0,amazon.nl,Shopify,,Netherlands,EUR,0,0,0,0,0,0,-13.32,-13.32,Released
+23/10/2026,94987660347,Order,880-1208936-1325613,9511292253,CLARK'S Cutting Board Wax 6oz,1,amazon.nl,Amazon,Arnhem,Netherlands,EUR,16.49,0,0,-1,-3.32,0,0,12.17,Released
+25/10/2026,94987660347,Order,619-6117220-6468987,9338679930,CLARK'S Stone & Concrete Wax 6oz,1,amazon.nl,Amazon,Eindhoven,Netherlands,EUR,20.62,0,0,-3.74,-3.56,0,0,13.32,Released
+05/11/2026,96604020620,Transfer,,,Bank Transfer,0,amazon.nl,Shopify,,Netherlands,EUR,0,0,0,0,0,0,-37.66,-37.66,Released
+11/11/2026,96604020620,Order,601-2562589-9726193,9338679930,CLARK'S Stone & Concrete Wax 6oz,1,amazon.nl,Amazon,Bocholtz,Netherlands,EUR,20.62,0,0,-3.24,-3.58,0,0,13.8,Released
+18/11/2026,96604020620,Order,809-9942608-3197721,9511292253,CLARK'S Cutting Board Wax 6oz,1,amazon.nl,Amazon,Amersfoort,Netherlands,EUR,16.49,0,0,-1,-3.34,0,0,12.15,Released
+26/11/2026,96916671915,Order,976-4732774-5357720,9338679930,CLARK'S Stone & Concrete Wax 6oz,1,amazon.nl,Amazon,Wondelgem,Netherlands,EUR,20.62,0.97,0,-3.24,-4.56,0,0,13.79,Released
+30/11/2026,96916671915,Order,931-3557928-5125695,9338679930,CLARK'S Stone & Concrete Wax 6oz,1,amazon.nl,Amazon,Hattemerbroek,Netherlands,EUR,20.62,0,0,-3.24,-3.58,0,0,13.8,Released
+03/12/2026,99754885887,Transfer,,,Bank Transfer,0,amazon.nl,Shopify,,Netherlands,EUR,0,0,0,0,0,0,-25.95,-25.95,Released
+03/12/2026,99754885887,Order,891-4181459-1609593,9511292253,CLARK'S Cutting Board Wax 6oz,1,amazon.nl,Amazon,Rotterdam,Netherlands,EUR,16.49,0.82,-0.82,-1,-3.34,0,0,12.15,Released
+03/12/2026,99754885887,Order,669-1096013-5420413,9338679930,CLARK'S Stone & Concrete Wax 6oz,1,amazon.nl,Amazon,Amsterdam,Netherlands,EUR,20.62,0,0,-3.24,-3.58,0,0,13.8,Released
+03/12/2026,99754885887,Order,569-9378336-7491749,9511292253,CLARK'S Cutting Board Wax 6oz,1,amazon.nl,Amazon,Deventer,Netherlands,EUR,16.49,0,0,-1,-3.34,0,0,12.15,Released
+05/12/2026,99754885887,Order,824-5751459-5498473,9338679930,CLARK'S Stone & Concrete Wax 6oz,1,amazon.nl,Amazon,Maasland,Netherlands,EUR,20.62,0,0,-3.24,-3.58,0,0,13.8,Released
+08/12/2026,99754885887,Order,948-7780810-9905146,9511292253,CLARK'S Cutting Board Wax 6oz,1,amazon.nl,Amazon,Dordrecht,Netherlands,EUR,16.49,0,0,-1,-3.34,0,0,12.15,Deferred
+09/12/2026,99754885887,Order,660-9844454-6153782,9605309132,CLARK'S Finishing Kit (FBA2),1,amazon.nl,Amazon,Helenaveen,Netherlands,EUR,30.12,0,0,-1.82,-4.11,0,0,24.19,Deferred

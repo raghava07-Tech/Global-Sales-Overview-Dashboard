@@ -1,0 +1,55 @@
+﻿date/time,settlement id,type,order id,sku,description,quantity,marketplace,fulfillment,order city,Country,Currency,product sales,shipping credits,promotional rebates,selling fees,fba fees,other transaction fees,other,total,Transaction Status
+08/01/2026,81431007969,Transfer,,,Bank Transfer,0,amazon.it,Shopify,,Italy,EUR,0,0,0,0,0,0,-12.35,-12.35,Released
+15/01/2026,97083222730,Order,918-8574309-4485986,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.it,Amazon,Torre Pedrera,Italy,EUR,15.53,0,0,-2.46,0,-0.05,0,13.02,Released
+20/01/2026,97083222730,Order,820-6355405-1130254,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.it,Amazon,Montefiore Conca,Italy,EUR,15.53,1.09,0,-2.46,-1.12,-0.05,0,12.99,Released
+05/02/2026,89545573326,Transfer,,,Bank Transfer,0,amazon.it,Shopify,,Italy,EUR,0,0,0,0,0,0,-26.01,-26.01,Released
+23/04/2026,95106523807,Order,843-6015077-9465415,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.it,Amazon,Caldine,Italy,EUR,15.53,0,0,-2.46,-7.16,-0.07,0,5.84,Released
+05/05/2026,95106523807,Order,663-4544318-5631326,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.it,Amazon,Vicenza,Italy,EUR,15.53,0,0,-2.46,-7.16,-0.07,0,5.84,Released
+14/05/2026,97902132276,Transfer,,,Bank Transfer,0,amazon.it,Shopify,,Italy,EUR,0,0,0,0,0,0,-5.84,-5.84,Released
+28/05/2026,95344287630,Transfer,,,Bank Transfer,0,amazon.it,Shopify,,Italy,EUR,0,0,0,0,0,0,-5.84,-5.84,Released
+09/06/2026,90959259013,Order,755-1166720-6218505,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.it,Amazon,Resana,Italy,EUR,15.53,0,0,-2.46,-7.16,-0.07,0,5.84,Released
+22/06/2026,92016749282,Order,544-7235054-1710038,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.it,Amazon,Arcugnano,Italy,EUR,15.53,0.34,-0.34,-2.46,-7.16,-0.07,0,5.84,Released
+25/06/2026,92016749282,Transfer,,,Bank Transfer,0,amazon.it,Shopify,,Italy,EUR,0,0,0,0,0,0,-5.84,-5.84,Released
+09/07/2026,89134885012,Transfer,,,Bank Transfer,0,amazon.it,Shopify,,Italy,EUR,0,0,0,0,0,0,-5.84,-5.84,Released
+14/07/2026,89134885012,Order,535-9631459-5096860,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.it,Amazon,Tortoreto Lido,Italy,EUR,15.53,0,0,-2.46,-7.16,-0.07,0,5.84,Released
+06/08/2026,80695644878,Transfer,,,Bank Transfer,0,amazon.it,Shopify,,Italy,EUR,0,0,0,0,0,0,-5.84,-5.84,Released
+26/08/2026,85865568917,Order,843-9053511-3415278,9641735953,CLARK'S Oil & Wax Kit (2 Pack),1,amazon.it,Amazon,Sassuolo,Italy,EUR,24.55,0,0,-3.89,-8.05,-0.12,0,12.49,Released
+17/09/2026,90184240739,Transfer,,,Bank Transfer,0,amazon.it,Shopify,,Italy,EUR,0,0,0,0,0,0,-12.49,-12.49,Released
+17/09/2026,90184240739,Order,650-3847165-3887505,9511292253,CLARK'S Cutting Board Wax 6oz,1,amazon.it,Amazon,Como,Italy,EUR,16.35,0,0,-2.59,-7.16,-0.08,0,6.52,Released
+17/09/2026,90184240739,Order,576-7065102-5784896,9414862184,CLARK'S Lavender Rosemary Wax 6oz,1,amazon.it,Amazon,Salvaterra,Italy,EUR,16.35,0,0,-2.59,-7.16,-0.08,0,6.52,Released
+17/09/2026,90184240739,Order,901-1473270-9519880,9641735953,CLARK'S Oil & Wax Kit (2 Pack),1,amazon.it,Amazon,Roma,Italy,EUR,24.55,0,0,-3.89,-8.58,-0.12,5.16,17.12,Released
+21/09/2026,90184240739,Order,735-1563399-5317000,9414862184,CLARK'S Lavender Rosemary Wax 6oz,1,amazon.it,Amazon,Aci Bonaccorsi,Italy,EUR,16.35,0,0,-2.59,-7.16,-0.08,0,6.52,Released
+23/09/2026,90184240739,Order,738-2241125-3384086,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.it,Amazon,Pistoia,Italy,EUR,15.53,0,0,-2.46,-7.16,-0.07,0,5.84,Released
+25/09/2026,86127361932,Order,945-2854722-9224491,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.it,Amazon,Arcugnano,Italy,EUR,15.53,0.36,-0.36,-2.46,-7.16,-0.07,0,5.84,Released
+27/09/2026,86127361932,Order,791-2828796-3048637,9641735953,CLARK'S Oil & Wax Kit (2 Pack),1,amazon.it,Amazon,Le Grazie,Italy,EUR,24.55,0,0,-3.89,-8.58,-0.12,0,11.96,Released
+28/09/2026,86127361932,Order,605-9578513-9860832,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.it,Amazon,Crema,Italy,EUR,15.53,0,0,-2.46,-7.16,-0.07,0,5.84,Released
+29/09/2026,86127361932,Order,854-8924450-3041195,9641735953,CLARK'S Oil & Wax Kit (2 Pack),1,amazon.it,Amazon,Milano,Italy,EUR,24.55,0,0,-3.89,-8.58,-0.12,0,11.96,Released
+30/09/2026,86127361932,Order,562-6576706-5146077,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.it,Amazon,Cabiate,Italy,EUR,15.53,0,0,-2.46,-7.16,-0.07,0,5.84,Released
+01/10/2026,86127361932,Transfer,,,Bank Transfer,0,amazon.it,Shopify,,Italy,EUR,0,0,0,0,0,0,-30.16,-30.16,Released
+04/10/2026,86127361932,Order,515-1055149-5980617,9641735953,CLARK'S Oil & Wax Kit (2 Pack),1,amazon.it,Amazon,Torino,Italy,EUR,24.55,0,0,-3.89,-8.58,-0.12,0,11.96,Released
+05/10/2026,86127361932,Order,759-3973190-8639626,9641735953,CLARK'S Oil & Wax Kit (2 Pack),1,amazon.it,Amazon,Mazze',Italy,EUR,24.3,3.99,0,-3.85,-11.88,-0.12,0,12.44,Released
+11/10/2026,94597180358,Order,631-9700023-8115713,9641735953,CLARK'S Oil & Wax Kit (2 Pack),1,amazon.it,Amazon,Civitanova Marche,Italy,EUR,24.55,0,0,-3.89,-5.02,-0.12,0,15.52,Released
+15/10/2026,94597180358,Transfer,,,Bank Transfer,0,amazon.it,Shopify,,Italy,EUR,0,0,0,0,0,0,-53.8,-53.8,Released
+22/10/2026,87306899889,Order,744-3684346-7027252,9338679930,CLARK'S Stone & Concrete Wax 6oz,1,amazon.it,Amazon,Quinto Vicentino,Italy,EUR,20.45,0,0,-3.24,-4.61,-0.1,0,12.5,Released
+29/10/2026,87306899889,Transfer,,,Bank Transfer,0,amazon.it,Shopify,,Italy,EUR,0,0,0,0,0,0,-39.92,-39.92,Released
+03/11/2026,87306899889,Order,917-6727803-9580445,9925765327,CLARK'S Cast Iron Seasoning Oil 12oz,1,amazon.it,Amazon,Arcade,Italy,EUR,14.71,0,0,-1.79,-7.19,-0.05,0,5.68,Released
+07/11/2026,97075516662,FBA Transaction Fees,,,FBA Storage Fee,0,amazon.it,Shopify,,Italy,EUR,0,0,0,0,-0.01,0,0,-0.01,Released
+09/11/2026,97075516662,Order,531-6547967-4725442,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.it,Amazon,Ciampino,Italy,EUR,15.53,0,0,-2.46,-3.99,-0.07,0,9.01,Released
+09/11/2026,97075516662,Order,830-2496164-9950591,9605309132,CLARK'S Finishing Kit (FBA2),1,amazon.it,Amazon,Monza,Italy,EUR,38.26,0,0,-6.07,-5.05,-0.18,0,26.96,Released
+09/11/2026,97075516662,Order,611-8257826-1755638,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.it,Amazon,Monza,Italy,EUR,15.53,0,0,-2.46,-3.99,-0.07,0,9.01,Released
+12/11/2026,97075516662,Transfer,,,Bank Transfer,0,amazon.it,Shopify,,Italy,EUR,0,0,0,0,0,0,-12.49,-12.49,Released
+13/11/2026,97075516662,Refund,907-5478108-8024581,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.it,Amazon,Ciampino,Italy,EUR,-15.53,0,0,1.97,0,0.07,0,-13.49,Released
+16/11/2026,97075516662,Order,793-5128595-7222349,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.it,Amazon,Gallarate,Italy,EUR,15.53,0,0,-2.46,-3.99,-0.07,0,9.01,Released
+16/11/2026,97075516662,Order,698-7070952-7698505,9641735953,CLARK'S Oil & Wax Kit (2 Pack),1,amazon.it,Amazon,Mediglia,Italy,EUR,24.55,0,0,-3.89,-5.05,-0.12,0,15.49,Released
+18/11/2026,97075516662,Order,749-4991829-1333119,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.it,Amazon,Roma,Italy,EUR,15.53,0,0,-2.46,-3.99,-0.07,0,9.01,Released
+26/11/2026,84069683020,Transfer,,,Bank Transfer,0,amazon.it,Shopify,,Italy,EUR,0,0,0,0,0,0,-57.14,-57.14,Released
+26/11/2026,84069683020,Refund,808-4421271-4621511,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.it,Amazon,Roma,Italy,EUR,-15.53,0,0,1.97,0,0.07,0,-13.49,Released
+03/12/2026,99152788804,Order,998-8879353-2739897,9641735953,CLARK'S Oil & Wax Kit (2 Pack),1,amazon.it,Amazon,Luco Mugello,Italy,EUR,24.55,0.42,-0.42,-3.89,-5.05,-0.12,0,15.49,Released
+05/12/2026,99152788804,Order,639-5258651-1985363,9641735953,CLARK'S Oil & Wax Kit (2 Pack),1,amazon.it,Amazon,Tortona,Italy,EUR,24.55,0,0,-3.89,-5.05,-0.12,0,15.49,Released
+07/12/2026,99152788804,Order,698-9030540-6031672,9641735953,CLARK'S Oil & Wax Kit (2 Pack),1,amazon.it,Amazon,Bresso,Italy,EUR,24.55,0,0,-3.89,-5.05,-0.12,0,15.49,Deferred
+07/12/2026,99152788804,FBA Transaction Fees,,,FBA Storage Fee,0,amazon.it,Shopify,,Italy,EUR,0,0,0,0,-0.03,0,0,-0.03,Released
+07/12/2026,99152788804,Order,715-7813554-7168535,9925765327,CLARK'S Cast Iron Seasoning Oil 12oz,1,amazon.it,Amazon,Montecchio,Italy,EUR,14.71,0,0,-1.79,-7.19,-0.05,0,5.68,Deferred
+11/12/2026,99152788804,Order,626-6796231-3672159,9414862184,CLARK'S Lavender Rosemary Wax 6oz,1,amazon.it,Amazon,Desana,Italy,EUR,16.35,0,0,-2.59,-7.19,-0.08,0,6.49,Deferred
+12/12/2026,99152788804,Order,873-6490509-1748285,9641735953,CLARK'S Oil & Wax Kit (2 Pack),1,amazon.it,Amazon,Dovadola,Italy,EUR,24.55,0,0,-3.89,-5.05,-0.12,0,15.49,Deferred
+14/12/2026,99152788804,Order,916-3796297-4765464,9414862184,CLARK'S Lavender Rosemary Wax 6oz,1,amazon.it,Amazon,Novi Ligure,Italy,EUR,16.35,0,0,-2.59,-7.19,-0.08,0,6.49,Deferred
+15/12/2026,99152788804,Order,815-7197870-1259415,9414862184,CLARK'S Lavender Rosemary Wax 6oz,1,amazon.it,Amazon,San Fiorano,Italy,EUR,16.35,0,0,-2.59,-7.19,-0.08,0,6.49,Deferred

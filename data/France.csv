@@ -1,0 +1,176 @@
+﻿date/time,settlement id,type,order id,sku,description,quantity,marketplace,fulfillment,order city,Country,Currency,product sales,shipping credits,promotional rebates,selling fees,fba fees,other transaction fees,other,total,Transaction Status
+02/01/2026,81004221510,Order,882-4658974-7616764,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Paray Sous Briailles,France,EUR,13.29,0,0,-2.07,-6.98,-0.18,0,4.06,Released
+02/01/2026,81004221510,Order,637-1516224-1877199,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Tours,France,EUR,13.29,1.11,-1.11,-2.07,-6.98,-0.18,0,4.06,Released
+04/01/2026,81004221510,Order,899-8167809-6593985,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,La Riche,France,EUR,13.29,0,0,-2.07,-6.98,-0.18,0,4.06,Released
+05/01/2026,81004221510,Order,615-7826081-9226423,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Lyon,France,EUR,13.29,0,0,-2.07,-6.98,-0.18,0,4.06,Released
+05/01/2026,81004221510,Order,862-5514233-8769802,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Vannes,France,EUR,13.29,0,0,-2.07,-6.98,-0.18,0,4.06,Released
+05/01/2026,81004221510,Order,728-3244726-9240360,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Bourges,France,EUR,13.29,0,0,-2.07,-6.98,-0.18,0,4.06,Released
+05/01/2026,81004221510,Order,727-7178660-2070057,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Huningue,France,EUR,13.29,0.82,0,-2.07,-7.81,-0.2,0,4.03,Released
+07/01/2026,81004221510,Order,642-5476570-7598458,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Vaires Sur Marne,France,EUR,13.29,0,0,-2.07,-6.98,-0.18,0,4.06,Released
+08/01/2026,81004221510,Transfer,,,Bank Transfer,0,amazon.fr,Shopify,,France,EUR,0,0,0,0,0,0,-98.73,-98.73,Released
+08/01/2026,81004221510,Order,996-4324068-7890128,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Maresches,France,EUR,13.29,1.11,-1.11,-2.07,-6.98,-0.18,0,4.06,Released
+08/01/2026,81004221510,Order,628-7577516-3646541,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.fr,Amazon,Maresches,France,EUR,15.79,1.11,-1.11,-2.46,-7.31,-0.2,0,5.82,Released
+10/01/2026,81004221510,Order,744-6992267-1360803,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Saint-Laurent-Du-Var,France,EUR,13.29,0,0,-2.07,-6.98,-0.18,0,4.06,Released
+12/01/2026,81004221510,Order,782-9027447-4540256,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Grenade,France,EUR,13.29,0,0,-2.07,-6.98,-0.18,0,4.06,Released
+13/01/2026,81004221510,Order,635-6546951-1616346,9309118048,CLARK'S Cutting Board Oil 12oz,3,amazon.fr,Amazon,Toulouse,France,EUR,39.87,2,-2,-6.21,-20.94,-0.54,0,12.18,Released
+15/01/2026,91083045207,Order,644-4691407-5070503,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Esparron,France,EUR,13.29,0,0,-2.07,-6.98,-0.18,0,4.06,Released
+15/01/2026,91083045207,Order,902-3797715-8853031,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.fr,Amazon,Paris,France,EUR,15.79,0,0,-2.46,-7.31,-0.2,0,5.82,Released
+15/01/2026,91083045207,Order,818-3537817-1201879,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Paris,France,EUR,13.29,0,0,-2.07,-6.98,-0.18,0,4.06,Released
+15/01/2026,91083045207,Order,580-4241177-2384591,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Narrosse,France,EUR,13.29,0,0,-2.07,-6.98,-0.18,0,4.06,Released
+15/01/2026,91083045207,Order,969-6825103-8163551,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Saint-Igest,France,EUR,13.29,3.32,0,-2.07,-10.33,-0.25,0,3.96,Released
+17/01/2026,91083045207,Order,686-4248718-8995762,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,La Vieille Loye,France,EUR,13.29,1.67,0,-2.07,-8.66,-0.21,0,4.02,Released
+19/01/2026,91083045207,Order,769-2932145-8556177,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Paris 09,France,EUR,13.29,0,0,-2.07,-6.98,-0.18,0,4.06,Released
+19/01/2026,91083045207,Order,509-7215344-6202316,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Vallauris,France,EUR,13.29,0,0,-2.07,-6.98,-0.18,0,4.06,Released
+19/01/2026,91083045207,Order,730-1237533-3254580,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Reims,France,EUR,13.29,0,0,-2.07,-6.98,-0.18,0,4.06,Released
+20/01/2026,91083045207,Order,621-8232676-2637024,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Virazeil,France,EUR,13.29,0,0,-2.07,-6.98,-0.18,0,4.06,Released
+20/01/2026,91083045207,Order,959-2304385-9801323,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Ste Foy,France,EUR,13.29,0,0,-2.07,-6.98,-0.18,0,4.06,Released
+21/01/2026,91083045207,Order,687-4510032-1741787,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Le Puy Sainte Réparade,France,EUR,13.16,0,0,-2.05,-6.98,-0.18,0,3.95,Released
+21/01/2026,91083045207,Order,881-4214062-6840991,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Saintes,France,EUR,13.29,0,0,-2.07,-6.98,-0.18,0,4.06,Released
+22/01/2026,91083045207,Transfer,,,Bank Transfer,0,amazon.fr,Shopify,,France,EUR,0,0,0,0,0,0,-62.29,-62.29,Released
+22/01/2026,91083045207,Order,688-9788786-7739456,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Beauvoir,France,EUR,13.29,0,0,-2.07,-6.98,-0.18,0,4.06,Released
+26/01/2026,91083045207,Order,984-4164977-8704657,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Fenain,France,EUR,13.29,0,0,-2.07,-6.98,-0.18,0,4.06,Released
+27/01/2026,91083045207,Order,791-3491367-3173762,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Trouville,France,EUR,13.29,2.92,0,-2.07,-9.92,-0.24,0,3.98,Released
+27/01/2026,91083045207,Order,864-1273538-6768381,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Draveil,France,EUR,13.29,0,0,-2.07,-6.98,-0.18,0,4.06,Released
+27/01/2026,91083045207,Order,998-5063339-8428069,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Anderlecht,France,EUR,13.29,0,0,-2.07,-6.98,-0.18,0,4.06,Released
+29/01/2026,80320703735,Order,975-2879734-3460216,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Maresches,France,EUR,13.29,1.11,-1.11,-2.07,-6.98,-0.18,0,4.06,Released
+29/01/2026,80320703735,Order,984-9012939-7111844,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.fr,Amazon,Maresches,France,EUR,15.79,1.11,-1.11,-2.46,-7.31,-0.2,0,5.82,Released
+01/02/2026,80320703735,Adjustment,905-6107476-1860704,9338679930,CLARK'S Stone & Concrete Wax 6oz,1,amazon.fr,Shopify,,France,EUR,0,0,0,0,0,0,12.48,12.48,Released
+03/02/2026,80320703735,Order,924-8070405-2018189,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Toulouges,France,EUR,13.29,0.67,-0.67,-2.07,-6.98,-0.18,0,4.06,Released
+04/02/2026,80320703735,Order,923-4181047-3845158,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Voiron,France,EUR,13.29,0,0,-2.07,-6.98,-0.18,0,4.06,Released
+05/02/2026,80320703735,Transfer,,,Bank Transfer,0,amazon.fr,Shopify,,France,EUR,0,0,0,0,0,0,-35.54,-35.54,Released
+06/02/2026,80320703735,Order,783-9500284-4654424,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Riec Sur Belon,France,EUR,13.29,0,0,-2.07,-6.98,-0.18,0,4.06,Released
+09/02/2026,80320703735,Order,975-1171699-3269410,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Gap,France,EUR,13.29,3.32,0,-2.07,-10.33,-0.25,0,3.96,Released
+09/02/2026,80320703735,Order,766-1836594-1593907,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Chatillon,France,EUR,13.29,0,0,-2.07,-6.98,-0.18,0,4.06,Released
+10/02/2026,80320703735,Order,830-9043883-7454640,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Rosny-Sous-Bois,France,EUR,13.29,0,0,-2.07,-6.98,-0.18,0,4.06,Released
+13/02/2026,92880975040,Order,882-7930252-5738406,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Lyon,France,EUR,13.29,0,0,-2.07,-6.98,-0.18,0,4.06,Released
+17/02/2026,92880975040,Order,724-1943800-7151621,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Vitry Sur Seine,France,EUR,13.29,0,0,-2.07,-6.98,-0.18,0,4.06,Released
+17/02/2026,92880975040,Order,573-9100175-3707889,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Meximieux,France,EUR,13.29,0.56,-0.56,-2.07,-6.98,-0.18,0,4.06,Released
+19/02/2026,92880975040,Transfer,,,Bank Transfer,0,amazon.fr,Shopify,,France,EUR,0,0,0,0,0,0,-38.22,-38.22,Released
+20/02/2026,92880975040,Order,665-6660207-7800881,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Paris,France,EUR,13.29,0,0,-2.07,-6.98,-0.18,0,4.06,Released
+20/02/2026,92880975040,Order,971-5051283-6477093,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.fr,Amazon,Paris,France,EUR,15.79,0,0,-2.46,-7.31,-0.2,0,5.82,Released
+23/02/2026,92880975040,Order,539-7210858-2224851,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Ajaccio,France,EUR,13.29,0.83,-0.83,-2.07,-6.98,-0.18,0,4.06,Released
+24/02/2026,92880975040,Order,795-1197630-8703518,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Saint-Cyr-L'École,France,EUR,13.29,0,0,-2.07,-6.98,-0.18,0,4.06,Released
+24/02/2026,92880975040,Order,738-3951961-8359158,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,St Remy Les Chevreuse,France,EUR,13.29,0,0,-2.07,-6.98,-0.18,0,4.06,Released
+24/02/2026,92880975040,Order,506-7805048-9080618,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Strasbourg,France,EUR,13.29,0,0,-2.07,-6.98,-0.18,0,4.06,Released
+02/03/2026,96577538229,Order,780-2711305-9716510,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.fr,Amazon,Megeve,France,EUR,15.79,0,0,-2.46,-7.31,-0.2,0,5.82,Released
+02/03/2026,96577538229,Order,656-8192817-8549656,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.fr,Amazon,Chens-Sur-Léman,France,EUR,15.79,0,0,-2.46,-7.31,-0.2,0,5.82,Released
+04/03/2026,96577538229,Order,875-7306776-9757602,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Paris,France,EUR,13.16,0,0,-2.05,-6.98,-0.18,0,3.95,Released
+05/03/2026,96577538229,Transfer,,,Bank Transfer,0,amazon.fr,Shopify,,France,EUR,0,0,0,0,0,0,-30.08,-30.08,Released
+06/03/2026,96577538229,Order,958-5514210-3213341,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Neris Les Bains,France,EUR,13.29,0,0,-2.07,-6.72,-0.17,0,4.33,Released
+09/03/2026,96577538229,Order,752-8398634-7171222,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Jonzac,France,EUR,13.29,0,0,-2.07,-6.72,-0.17,0,4.33,Released
+19/03/2026,83326363155,Transfer,,,Bank Transfer,0,amazon.fr,Shopify,,France,EUR,0,0,0,0,0,0,-40.22,-40.22,Released
+02/04/2026,89763986931,Transfer,,,Bank Transfer,0,amazon.fr,Shopify,,France,EUR,0,0,0,0,0,0,-4.33,-4.33,Released
+13/07/2026,94260204519,Amazon Fees,,,EPR Eco-Contribution,0,amazon.fr,Shopify,,France,EUR,0,0,0,-9.89,0,0,0,-9.89,Released
+13/07/2026,94260204519,Amazon Fees,,,EPR Service Fee,0,amazon.fr,Shopify,,France,EUR,0,0,0,-29.53,0,0,0,-29.53,Released
+22/07/2026,84772818279,Order,817-1675818-5260109,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.fr,Amazon,Pornic,France,EUR,15.79,0,0,-2.46,-7.16,-0.28,0,5.89,Released
+12/08/2026,95289860955,Amazon Fees,,,EPR Eco-Contribution,0,amazon.fr,Shopify,,France,EUR,0,0,0,-2.55,0,0,0,-2.55,Released
+12/08/2026,95289860955,Amazon Fees,,,EPR Service Fee,0,amazon.fr,Shopify,,France,EUR,0,0,0,-29.32,0,0,0,-29.32,Released
+13/08/2026,84254106006,Amazon Fees,,,EPR Eco-Contribution,0,amazon.fr,Shopify,,France,EUR,0,0,0,-0.4,0,0,0,-0.4,Released
+13/08/2026,84254106006,Amazon Fees,,,EPR Service Fee,0,amazon.fr,Shopify,,France,EUR,0,0,0,-29.25,0,0,0,-29.25,Released
+18/08/2026,84254106006,Debt,,,Cross-Account Debt Adjustment,0,amazon.fr,Shopify,,France,EUR,0,0,0,0,0,0,25.84,25.84,Released
+21/08/2026,84254106006,Order,612-2259367-9979597,9641735953,CLARK'S Oil & Wax Kit (2 Pack),1,amazon.fr,Amazon,His,France,EUR,24.96,0,0,-3.89,-8.05,-0.36,0,12.66,Released
+02/09/2026,83357892607,Service Fee,,,Advertising Cost,0,amazon.fr,Shopify,,France,EUR,0,0,0,0,0,-1.4,0,-1.4,Released
+06/09/2026,83357892607,Order,789-3209144-3897525,9641735953,CLARK'S Oil & Wax Kit (2 Pack),1,amazon.fr,Amazon,Cocheren,France,EUR,24.96,0,0,-3.89,-8.05,-0.36,0,12.66,Released
+08/09/2026,83357892607,Order,709-4802185-9475983,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.fr,Amazon,Narbonne,France,EUR,15.79,0,0,-2.46,-7.16,-0.28,0,5.89,Released
+09/09/2026,83357892607,Order,647-2255889-1093833,9925765327,CLARK'S Cast Iron Seasoning Oil 12oz,1,amazon.fr,Amazon,Rostrenen,France,EUR,14.96,0,0,-1.79,-7.16,-0.26,0,5.75,Released
+09/09/2026,83357892607,Order,993-8598382-9169461,9641735953,CLARK'S Oil & Wax Kit (2 Pack),1,amazon.fr,Amazon,Mazayes,France,EUR,24.96,1.11,-1.11,-3.89,-8.58,-0.38,0,12.11,Released
+10/09/2026,84552306015,Order,621-3841271-3661674,9414862184,CLARK'S Lavender Rosemary Wax 6oz,1,amazon.fr,Amazon,Montagnac,France,EUR,16.62,0,0,-2.59,-7.16,-0.29,0,6.58,Released
+12/09/2026,84552306015,Order,719-6572708-2789688,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Marsillargues,France,EUR,13.29,0,0,-2.07,-6.82,-0.26,0,4.14,Released
+12/09/2026,84552306015,Order,682-1796326-3931761,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Toulon,France,EUR,13.29,0.42,-0.42,-2.07,-6.82,-0.26,0,4.14,Released
+13/09/2026,84552306015,Order,839-9391532-8502072,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Rumersheim Le Haut,France,EUR,13.29,0,0,-2.07,-6.82,-0.26,0,4.14,Released
+13/09/2026,84552306015,Order,767-2193267-3948128,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Paris,France,EUR,13.29,0,0,-2.07,-6.82,-0.26,0,4.14,Released
+14/09/2026,84552306015,Order,996-6645746-6766889,9338679930,CLARK'S Stone & Concrete Wax 6oz,1,amazon.fr,Amazon,Gondrin,France,EUR,20.79,0,0,-3.24,-7.16,-0.31,0,10.08,Released
+17/09/2026,84552306015,Order,517-3537379-9891111,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Narbonne,France,EUR,13.29,0,0,-2.07,-6.82,-0.26,0,4.14,Released
+18/09/2026,84552306015,Order,753-3797949-2454074,9641735953,CLARK'S Oil & Wax Kit (2 Pack),1,amazon.fr,Amazon,Routier,France,EUR,24.96,0,0,-3.89,-8.58,-0.38,0,12.11,Released
+20/09/2026,84552306015,Order,608-9795179-7132279,9004665093,CLARK'S Cutting Board Cleaner 12oz,2,amazon.fr,Amazon,Bouillon,France,EUR,31.58,1.11,-1.11,-4.92,-14.31,-0.58,0,11.77,Released
+20/09/2026,84552306015,Order,923-1381214-4061610,9338679930,CLARK'S Stone & Concrete Wax 6oz,1,amazon.fr,Amazon,Bouillon,France,EUR,20.79,0.56,-0.56,-3.24,-7.16,-0.31,0,10.08,Released
+21/09/2026,84552306015,Order,502-2971931-9551550,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Le Mesnil-Le-Roi,France,EUR,13.29,0,0,-2.07,-6.82,-0.26,0,4.14,Released
+22/09/2026,84552306015,Order,742-3304017-9481649,9338679930,CLARK'S Stone & Concrete Wax 6oz,1,amazon.fr,Amazon,Marseille,France,EUR,20.79,0,0,-3.24,-7.16,-0.31,0,10.08,Released
+27/09/2026,93135402263,Order,853-6387275-3547725,9641735953,CLARK'S Oil & Wax Kit (2 Pack),1,amazon.fr,Amazon,Marseille,France,EUR,24.96,0,0,-3.89,-8.58,-0.38,0,12.11,Released
+28/09/2026,93135402263,Order,878-8879627-7120518,9925765327,CLARK'S Cast Iron Seasoning Oil 12oz,1,amazon.fr,Amazon,Fontenay-Aux-Roses,France,EUR,14.96,0,0,-1.79,-7.16,-0.26,0,5.75,Released
+29/09/2026,93135402263,Order,558-2266812-6401066,9414862184,CLARK'S Lavender Rosemary Wax 6oz,1,amazon.fr,Amazon,Tourouzelle,France,EUR,16.62,1.11,-1.11,-2.59,-7.16,-0.29,0,6.58,Released
+30/09/2026,93135402263,Order,537-5485563-4488893,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Bertaucourt Epourdon,France,EUR,13.29,1.66,-1.66,-2.07,-6.82,-0.26,0,4.14,Released
+30/09/2026,93135402263,Order,749-2069014-8900536,9641735953,CLARK'S Oil & Wax Kit (2 Pack),1,amazon.fr,Amazon,Bertaucourt Epourdon,France,EUR,24.96,1.66,-1.66,-3.89,-8.58,-0.38,0,12.11,Released
+30/09/2026,93135402263,Order,812-6604733-1581979,9925765327,CLARK'S Cast Iron Seasoning Oil 12oz,1,amazon.fr,Amazon,Paris,France,EUR,14.96,0,0,-1.79,-7.16,-0.26,0,5.75,Released
+30/09/2026,93135402263,Order,996-7680326-3389095,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Arzacq Arraziguet,France,EUR,13.29,0,0,-2.07,-6.82,-0.26,0,4.14,Released
+01/10/2026,93135402263,Transfer,,,Bank Transfer,0,amazon.fr,Shopify,,France,EUR,0,0,0,0,0,0,-67.46,-67.46,Released
+02/10/2026,93135402263,Service Fee,,,Advertising Cost,0,amazon.fr,Shopify,,France,EUR,0,0,0,0,0,-5.72,0,-5.72,Released
+02/10/2026,93135402263,Order,967-7661067-1364409,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Lusigny-Sur-Barse,France,EUR,13.29,0,0,-2.07,-6.82,-0.26,0,4.14,Released
+04/10/2026,93135402263,Order,778-4180920-7887226,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Antony,France,EUR,13.29,0,0,-2.07,-6.82,-0.26,0,4.14,Released
+06/10/2026,93135402263,Order,838-3643248-4238073,9414862184,CLARK'S Lavender Rosemary Wax 6oz,1,amazon.fr,Amazon,Puilacher,France,EUR,16.62,0,0,-2.59,-7.16,-0.29,0,6.58,Released
+08/10/2026,81812041390,Order,711-8956786-3248910,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Ploermel,France,EUR,13.29,0,0,-2.07,-6.82,-0.26,0,4.14,Released
+09/10/2026,81812041390,Order,803-2994810-7420492,9641735953,CLARK'S Oil & Wax Kit (2 Pack),1,amazon.fr,Amazon,St Gildas Des Bois,France,EUR,24.96,0,0,-3.89,-8.58,-0.38,0,12.11,Released
+10/10/2026,81812041390,Order,867-5511279-9202642,9338679930,CLARK'S Stone & Concrete Wax 6oz,1,amazon.fr,Amazon,Paris,France,EUR,20.79,0,0,-3.24,-7.16,-0.31,0,10.08,Released
+11/10/2026,81812041390,Order,952-6950174-5905696,9641735953,CLARK'S Oil & Wax Kit (2 Pack),1,amazon.fr,Amazon,Pruniers-En-Sologne,France,EUR,24.96,0,0,-3.89,-8.58,-0.38,0,12.11,Released
+11/10/2026,81812041390,Order,625-8647471-1360760,9641735953,CLARK'S Oil & Wax Kit (2 Pack),1,amazon.fr,Amazon,Toulouse,France,EUR,24.96,1.66,-1.66,-3.89,-8.58,-0.38,0,12.11,Released
+12/10/2026,81812041390,Order,879-7481780-6454907,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.fr,Amazon,Herrlisheim Pres Colmar,France,EUR,15.79,0,0,-2.46,-7.16,-0.28,0,5.89,Released
+12/10/2026,81812041390,Order,786-6771786-6814831,9338679930,CLARK'S Stone & Concrete Wax 6oz,1,amazon.fr,Amazon,Montmerle Sur Saone,France,EUR,20.79,0,0,-3.24,-7.16,-0.31,0,10.08,Released
+15/10/2026,81812041390,Transfer,,,Bank Transfer,0,amazon.fr,Shopify,,France,EUR,0,0,0,0,0,0,-89.19,-89.19,Released
+21/10/2026,81812041390,Order,969-7861978-7421840,9999894453,CLARK'S Lavender Finishing Kit (4 Pack),1,amazon.fr,Amazon,Chanonat,France,EUR,35.79,0,0,-5.58,-8.58,-0.43,0,21.2,Released
+22/10/2026,86248270373,Order,573-5032939-9781501,9338679930,CLARK'S Stone & Concrete Wax 6oz,1,amazon.fr,Amazon,Saint-Pierre-D'Oléron,France,EUR,20.79,3.33,0,-3.24,-11.15,-0.43,0,9.3,Released
+22/10/2026,86248270373,Order,522-1734725-3791530,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Antibes,France,EUR,13.29,0,0,-2.07,-6.82,-0.26,0,4.14,Released
+23/10/2026,86248270373,Order,538-8524123-6056334,9925765327,CLARK'S Cast Iron Seasoning Oil 12oz,1,amazon.fr,Amazon,Boissy St Leger,France,EUR,14.96,0,0,-1.79,-7.16,-0.26,0,5.75,Released
+24/10/2026,86248270373,Order,729-8618706-7739473,9414862184,CLARK'S Lavender Rosemary Wax 6oz,1,amazon.fr,Amazon,Les Baroches,France,EUR,16.62,0,0,-2.59,-7.16,-0.29,0,6.58,Released
+26/10/2026,86248270373,Order,656-4409887-5240407,9641735953,CLARK'S Oil & Wax Kit (2 Pack),1,amazon.fr,Amazon,Paris,France,EUR,24.96,0,0,-3.89,-8.58,-0.38,0,12.11,Released
+26/10/2026,86248270373,Order,706-6150616-4281727,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.fr,Amazon,Courcite,France,EUR,15.79,1.66,0,-2.46,-9.15,-0.34,0,5.5,Released
+28/10/2026,86248270373,Order,735-8266861-2545817,9511292253,CLARK'S Cutting Board Wax 6oz,1,amazon.fr,Amazon,Joue Les Tours,France,EUR,16.62,0,0,-2.59,-7.16,-0.29,0,6.58,Released
+29/10/2026,86248270373,Transfer,,,Bank Transfer,0,amazon.fr,Shopify,,France,EUR,0,0,0,0,0,0,-73.1,-73.1,Released
+29/10/2026,86248270373,Order,517-1709747-8461768,9435439677,CLARK'S Lavender Oil & Wax Kit (2 Pack),1,amazon.fr,Amazon,Paris,France,EUR,24.71,0,0,-3.85,-8.58,-0.38,0,11.9,Released
+02/11/2026,86248270373,Order,911-2102220-5039047,9414862184,CLARK'S Lavender Rosemary Wax 6oz,1,amazon.fr,Amazon,Verrières En Anjou,France,EUR,16.62,0,0,-2.59,-7.19,-0.3,0,6.54,Released
+02/11/2026,86248270373,Service Fee,,,Advertising Cost,0,amazon.fr,Shopify,,France,EUR,0,0,0,0,0,-11.35,0,-11.35,Released
+03/11/2026,86248270373,Order,821-4480301-2249621,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Vaux Sur Somme,France,EUR,13.3,0,0,-2.07,-6.85,-0.27,0,4.11,Released
+03/11/2026,86248270373,Order,977-9681645-7839551,9511292253,CLARK'S Cutting Board Wax 6oz,1,amazon.fr,Amazon,Vaux Sur Somme,France,EUR,16.62,0,0,-2.59,-7.19,-0.3,0,6.54,Released
+05/11/2026,87293428943,Order,830-4711521-6762715,9641735953,CLARK'S Oil & Wax Kit (2 Pack),1,amazon.fr,Amazon,Bellevigne En Layon,France,EUR,24.96,0,0,-3.89,-8.62,-0.38,0,12.07,Released
+07/11/2026,87293428943,Order,529-4788258-2926447,9338679930,CLARK'S Stone & Concrete Wax 6oz,1,amazon.fr,Amazon,Leitir Ceanainn,France,EUR,20.79,0.63,0,-3.24,-7.85,-0.34,0,9.99,Released
+10/11/2026,87293428943,Order,508-7250912-5120140,9511292253,CLARK'S Cutting Board Wax 6oz,1,amazon.fr,Amazon,Saint Paul D'Izeaux,France,EUR,16.62,0.84,-0.84,-2.59,-7.19,-0.3,0,6.54,Released
+10/11/2026,87293428943,Order,989-4787562-1946052,9641735953,CLARK'S Oil & Wax Kit (2 Pack),1,amazon.fr,Amazon,Roissy-En-France,France,EUR,24.71,0,0,-3.85,-5.91,0,0,14.95,Released
+12/11/2026,87293428943,Transfer,,,Bank Transfer,0,amazon.fr,Shopify,,France,EUR,0,0,0,0,0,0,-46.31,-46.31,Released
+12/11/2026,87293428943,Order,753-6906763-1793787,9414862184,CLARK'S Lavender Rosemary Wax 6oz,1,amazon.fr,Amazon,Riez,France,EUR,16.62,0,0,-2.59,-7.19,-0.3,0,6.54,Released
+12/11/2026,87293428943,Order,618-5117675-9276383,9338679930,CLARK'S Stone & Concrete Wax 6oz,1,amazon.fr,Amazon,Bastelicaccia,France,EUR,20.79,3.33,0,-3.24,-8.52,-0.36,0,12,Released
+12/11/2026,87293428943,Order,915-6781712-3853717,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Monistrol Sur Loire,France,EUR,13.29,0.83,-0.83,-2.07,-6.85,-0.27,0,4.1,Released
+14/11/2026,87293428943,Order,503-7087141-8751004,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.fr,Amazon,Nice,France,EUR,15.79,0,0,-2.46,-4.8,-0.21,0,8.32,Released
+14/11/2026,87293428943,Order,674-7578315-2020569,9605309132,CLARK'S Finishing Kit (FBA2),1,amazon.fr,Amazon,Nice,France,EUR,38.89,0,0,-6.07,-5.91,-0.36,0,26.55,Released
+16/11/2026,87293428943,Order,967-1169683-7348991,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Romilly Sur Seine,France,EUR,13.29,0,0,-2.07,-6.85,-0.27,0,4.1,Released
+19/11/2026,85377453047,Order,617-9595224-4820797,9511292253,CLARK'S Cutting Board Wax 6oz,3,amazon.fr,Amazon,Courbouzon,France,EUR,49.87,0,0,-7.77,-21.57,-0.88,0,19.65,Released
+20/11/2026,85377453047,Order,861-7187510-4579169,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Saint Etienne Des Guérets,France,EUR,13.29,0,0,-2.07,-6.85,-0.27,0,4.1,Released
+20/11/2026,85377453047,Order,922-5860849-8851260,9641735953,CLARK'S Oil & Wax Kit (2 Pack),1,amazon.fr,Amazon,Beauville,France,EUR,24.96,0,0,-3.89,-5.91,-0.3,0,14.86,Released
+20/11/2026,85377453047,Order,832-6001468-9511991,9925765327,CLARK'S Cast Iron Seasoning Oil 12oz,1,amazon.fr,Amazon,Bordeaux,France,EUR,14.96,0,0,-1.79,-7.19,-0.27,0,5.71,Released
+21/11/2026,85377453047,Order,770-1020091-2910465,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Pont-De-Chéruy,France,EUR,13.29,0,0,-2.07,-6.85,-0.27,0,4.1,Released
+23/11/2026,85377453047,Order,926-4607072-2474893,9641735953,CLARK'S Oil & Wax Kit (2 Pack),1,amazon.fr,Amazon,Vallorcine,France,EUR,24.96,0,0,-3.89,-5.91,-0.3,0,14.86,Released
+23/11/2026,85377453047,Order,688-8791957-2454255,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Paris,France,EUR,13.29,0,0,-2.07,-6.85,-0.27,0,4.1,Released
+25/11/2026,85377453047,Order,989-7451007-1279227,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Cannes,France,EUR,13.29,0,0,-2.07,-6.85,-0.27,0,4.1,Released
+26/11/2026,85377453047,Transfer,,,Bank Transfer,0,amazon.fr,Shopify,,France,EUR,0,0,0,0,0,0,-95.4,-95.4,Released
+27/11/2026,85377453047,Order,599-2372354-8571047,9641735953,CLARK'S Oil & Wax Kit (2 Pack),1,amazon.fr,Amazon,Beaupreau,France,EUR,24.96,0,0,-3.89,-5.91,-0.3,0,14.86,Released
+27/11/2026,85377453047,Order,653-7372310-2249300,9338679930,CLARK'S Stone & Concrete Wax 6oz,1,amazon.fr,Amazon,Rennes,France,EUR,20.79,0,0,-3.24,-5.17,-0.26,0,12.12,Released
+28/11/2026,85377453047,Order,708-2513432-8826829,9338679930,CLARK'S Stone & Concrete Wax 6oz,1,amazon.fr,Amazon,Mandelieu-La-Napoule,France,EUR,20.79,0,0,-3.24,-5.17,-0.26,0,12.12,Released
+30/11/2026,85377453047,Order,553-3985739-4968396,9605309132,CLARK'S Finishing Kit (FBA2),1,amazon.fr,Amazon,Longuyon,France,EUR,38.89,0,0,-6.07,-5.91,-0.36,0,26.55,Released
+30/11/2026,85377453047,Order,739-8275347-1608927,9338679930,CLARK'S Stone & Concrete Wax 6oz,2,amazon.fr,Amazon,St Hippolyte Du Fort,France,EUR,41.58,3.33,-3.33,-6.48,-10.34,-0.5,0,24.26,Released
+02/12/2026,85377453047,Service Fee,,,Advertising Cost,0,amazon.fr,Shopify,,France,EUR,0,0,0,0,0,-11.27,0,-11.27,Released
+02/12/2026,85377453047,Order,569-7292979-9504697,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Jouques,France,EUR,13.29,0,0,-2.07,-6.85,-0.27,0,4.1,Released
+02/12/2026,85377453047,Order,728-7159874-4022964,9435439677,CLARK'S Lavender Oil & Wax Kit (2 Pack),1,amazon.fr,Amazon,Pully,France,EUR,24.96,1.3,-1.3,-3.89,-8.62,-0.38,0,12.07,Released
+03/12/2026,84629092507,Order,654-9332005-9495321,9435439677,CLARK'S Lavender Oil & Wax Kit (2 Pack),1,amazon.fr,Amazon,La Freissinouse,France,EUR,24.96,1.66,-1.66,-3.89,-8.62,-0.38,0,12.07,Released
+03/12/2026,84629092507,Order,811-5553938-6320986,9414862184,CLARK'S Lavender Rosemary Wax 6oz,1,amazon.fr,Amazon,Hericy,France,EUR,16.46,0,0,-2.57,-7.19,-0.3,0,6.4,Released
+04/12/2026,84629092507,Order,547-2692725-3231361,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Arthes,France,EUR,13.29,1.67,-1.67,-2.07,-6.85,-0.27,0,4.1,Deferred
+06/12/2026,84629092507,Order,956-7923580-7921857,9414862184,CLARK'S Lavender Rosemary Wax 6oz,1,amazon.fr,Amazon,Hericy,France,EUR,16.62,0,0,-2.59,-7.19,-0.3,0,6.54,Released
+07/12/2026,84629092507,Order,813-9875144-5479573,9414862184,CLARK'S Lavender Rosemary Wax 6oz,1,amazon.fr,Amazon,Argentré-Du-Plessis,France,EUR,16.62,0,0,-2.59,-7.19,-0.3,0,6.54,Deferred
+07/12/2026,84629092507,Order,695-1398301-2121018,9511292253,CLARK'S Cutting Board Wax 6oz,1,amazon.fr,Amazon,Mericourt,France,EUR,16.62,0,0,-2.59,-7.19,-0.3,0,6.54,Released
+07/12/2026,84629092507,Order,680-4878567-5157950,9605309132,CLARK'S Finishing Kit (FBA2),1,amazon.fr,Amazon,St Jean D Aulps,France,EUR,38.89,1.66,-1.66,-6.07,-5.91,-0.36,0,26.55,Released
+07/12/2026,84629092507,Order,723-5288032-2601797,9641735953,CLARK'S Oil & Wax Kit (2 Pack),1,amazon.fr,Amazon,Tallende,France,EUR,24.96,0,0,-3.89,-5.91,-0.3,0,14.86,Deferred
+08/12/2026,84629092507,Order,580-9350268-8652704,9511292253,CLARK'S Cutting Board Wax 6oz,1,amazon.fr,Amazon,Bruxelles,France,EUR,16.46,0,0,-2.57,-7.19,-0.3,0,6.4,Deferred
+08/12/2026,84629092507,Order,517-5872749-4819142,9338679930,CLARK'S Stone & Concrete Wax 6oz,1,amazon.fr,Amazon,Paris,France,EUR,20.79,0,0,-12.96,-5.17,-0.55,-12.47,-10.36,Deferred
+08/12/2026,84629092507,Order,624-6327811-6578096,9338679930,CLARK'S Stone & Concrete Wax 6oz,3,amazon.fr,Amazon,Paris,France,EUR,62.38,0,0,0,-15.51,-0.47,12.47,58.87,Deferred
+08/12/2026,84629092507,Order,558-6699573-7892841,9511292253,CLARK'S Cutting Board Wax 6oz,1,amazon.fr,Amazon,Vaissac,France,EUR,16.62,0,0,-2.59,-7.19,-0.3,0,6.54,Deferred
+08/12/2026,84629092507,Order,615-4348951-6529724,9435439677,CLARK'S Lavender Oil & Wax Kit (2 Pack),1,amazon.fr,Amazon,Lille,France,EUR,24.96,0,0,-3.89,-8.62,-0.38,0,12.07,Deferred
+09/12/2026,84629092507,Order,980-7981335-5710234,9641735953,CLARK'S Oil & Wax Kit (2 Pack),1,amazon.fr,Amazon,Hirsingue,France,EUR,24.96,0,0,-3.89,-5.91,-0.3,0,14.86,Deferred
+09/12/2026,84629092507,Order,681-7510010-7433705,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.fr,Amazon,Hirsingue,France,EUR,15.79,0,0,-2.46,-4.8,-0.21,0,8.32,Deferred
+11/12/2026,84629092507,Order,590-6231360-3467368,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,La Vieille Loye,France,EUR,13.29,3.33,0,-2.07,-10.09,-0.37,0,4.09,Deferred
+11/12/2026,84629092507,Order,863-2844384-1701959,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Marcoussis,France,EUR,13.29,1.67,-1.67,-2.07,-6.85,-0.27,0,4.1,Deferred
+11/12/2026,84629092507,Order,741-8346647-1035569,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.fr,Amazon,Genlis,France,EUR,13.29,0,0,-2.07,-6.85,-0.27,0,4.1,Deferred
+12/12/2026,84629092507,Order,636-5952614-4323928,9605309132,CLARK'S Finishing Kit (FBA2),1,amazon.fr,Amazon,Pontault Combault,France,EUR,38.89,0,0,-6.07,-5.91,-0.36,0,26.55,Deferred
+12/12/2026,84629092507,Order,538-2573286-9823999,9511292253,CLARK'S Cutting Board Wax 6oz,1,amazon.fr,Amazon,Vienne,France,EUR,16.62,0,0,-2.59,-7.19,-0.3,0,6.54,Deferred
+13/12/2026,84629092507,Order,673-6319469-7650441,9641735953,CLARK'S Oil & Wax Kit (2 Pack),1,amazon.fr,Amazon,Billy-Montigny,France,EUR,24.96,0,0,-3.89,-5.91,-0.3,0,14.86,Deferred
+13/12/2026,84629092507,Order,654-7892012-2684521,9338679930,CLARK'S Stone & Concrete Wax 6oz,1,amazon.fr,Amazon,Cucq,France,EUR,20.79,0,0,-3.24,-5.17,-0.26,0,12.12,Deferred
+14/12/2026,84629092507,Order,507-8477605-9008574,9511292253,CLARK'S Cutting Board Wax 6oz,1,amazon.fr,Amazon,Nodebais,France,EUR,16.62,1.23,-1.23,-2.59,-7.19,-0.3,0,6.54,Deferred
+14/12/2026,84629092507,Order,818-3886936-6673186,9338679930,CLARK'S Stone & Concrete Wax 6oz,1,amazon.fr,Amazon,Marseille,France,EUR,20.79,0,0,-3.24,-5.17,-0.26,0,12.12,Deferred
+15/12/2026,84629092507,Order,632-6948739-6752881,9641735953,CLARK'S Oil & Wax Kit (2 Pack),1,amazon.fr,Amazon,Paris,France,EUR,24.96,0,0,-3.89,-5.91,-0.3,0,14.86,Deferred
+15/12/2026,84629092507,Order,561-4251432-9923057,9511292253,CLARK'S Cutting Board Wax 6oz,1,amazon.fr,Amazon,St Pardoux L Ortigier,France,EUR,16.62,0,0,-2.59,-7.19,-0.3,0,6.54,Deferred

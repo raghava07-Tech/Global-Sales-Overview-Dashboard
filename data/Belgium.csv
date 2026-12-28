@@ -1,0 +1,33 @@
+﻿date/time,settlement id,type,order id,sku,description,quantity,marketplace,fulfillment,order city,Country,Currency,product sales,shipping credits,promotional rebates,selling fees,fba fees,other transaction fees,other,total,Transaction Status
+06/01/2026,83883422707,Order,668-7596976-1896659,9309118048,CLARK'S Cutting Board Oil 12oz,2,amazon.com.be,Amazon,Philippeville,Belgium,EUR,25.9,0,0,-4.08,-5.7,0,0,16.12,Released
+12/01/2026,83883422707,Order,882-1542389-6408702,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.com.be,Amazon,Peer,Belgium,EUR,12.95,0.41,-0.41,-2.04,-2.85,0,0,8.06,Released
+14/01/2026,83883422707,Transfer,,,Bank Transfer,0,amazon.com.be,Shopify,,Belgium,EUR,0,0,0,0,0,0,-14.96,-14.96,Released
+16/01/2026,99265896149,Order,699-9474198-5563528,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.com.be,Amazon,Genk,Belgium,EUR,12.95,1.02,-1.02,-2.04,-2.85,0,0,8.06,Released
+23/01/2026,99265896149,Order,912-7564993-8564033,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.com.be,Amazon,Merelbeke-Melle,Belgium,EUR,14.64,0,0,-2.3,-2.96,0,0,9.38,Released
+28/01/2026,99265896149,Transfer,,,Bank Transfer,0,amazon.com.be,Shopify,,Belgium,EUR,0,0,0,0,0,0,-32.24,-32.24,Released
+02/02/2026,88747148033,Order,792-2683894-5048230,9309118048,CLARK'S Cutting Board Oil 12oz,2,amazon.com.be,Amazon,Ochamps,Belgium,EUR,25.9,0,0,-6.12,-5.92,0,-2.72,11.14,Released
+02/02/2026,88747148033,Order,730-5009473-9927469,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.com.be,Amazon,Ochamps,Belgium,EUR,12.95,0,0,0,-2.96,0,2.72,12.71,Released
+10/02/2026,88747148033,Order,846-6021344-7746299,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.com.be,Amazon,Grimbergen,Belgium,EUR,12.95,2.06,0,-2.04,-5.05,0,0,7.92,Released
+11/02/2026,88747148033,Transfer,,,Bank Transfer,0,amazon.com.be,Shopify,,Belgium,EUR,0,0,0,0,0,0,-9.38,-9.38,Released
+12/02/2026,92819290969,Order,807-7315732-9597379,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.com.be,Amazon,Bunsbeek,Belgium,EUR,12.95,0,0,-2.04,-2.96,0,0,7.95,Released
+16/02/2026,92819290969,Refund,706-9242750-8167024,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.com.be,Amazon,Merelbeke-Melle,Belgium,EUR,-14.64,0,0,1.84,0,0,0,-12.8,Released
+18/02/2026,92819290969,Order,740-4388540-7785633,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.com.be,Amazon,Blégny,Belgium,EUR,12.95,2.06,-2.06,-2.04,-2.96,0,0,7.95,Released
+25/02/2026,92819290969,Transfer,,,Bank Transfer,0,amazon.com.be,Shopify,,Belgium,EUR,0,0,0,0,0,0,-26.92,-26.92,Released
+11/03/2026,81438861187,Transfer,,,Bank Transfer,0,amazon.com.be,Shopify,,Belgium,EUR,0,0,0,0,0,0,-7.95,-7.95,Released
+18/09/2026,81341393606,Order,874-9076199-7106350,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.com.be,Amazon,Jurbise,Belgium,EUR,12.95,0,0,-2.04,-3,0,0,7.91,Released
+18/09/2026,81341393606,Order,782-1861449-4093931,9511292253,CLARK'S Cutting Board Wax 6oz,1,amazon.com.be,Amazon,Schaerbeek,Belgium,EUR,14.65,0,0,-0.89,-3,0,0,10.76,Released
+24/09/2026,89949986191,Order,549-8442895-4302110,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.com.be,Amazon,Overijse,Belgium,EUR,12.95,0,0,-2.04,-3,0,0,7.91,Released
+27/09/2026,89949986191,Order,515-1240361-4009009,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.com.be,Amazon,Ixelles,Belgium,EUR,14.64,0,0,-2.3,-3,0,0,9.34,Released
+01/10/2026,89949986191,Order,923-7412685-5687596,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.com.be,Amazon,Booischot,Belgium,EUR,14.64,0,0,-2.3,-3,0,0,9.34,Released
+01/10/2026,89949986191,Order,592-9921306-3913565,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.com.be,Amazon,Booischot,Belgium,EUR,12.95,0,0,-2.04,-3,0,0,7.91,Released
+05/10/2026,89949986191,Order,639-6071309-3083807,9511292253,CLARK'S Cutting Board Wax 6oz,1,amazon.com.be,Amazon,Kortenberg,Belgium,EUR,14.65,0,0,-0.89,-3,0,0,10.76,Released
+07/10/2026,89949986191,Transfer,,,Bank Transfer,0,amazon.com.be,Shopify,,Belgium,EUR,0,0,0,0,0,0,-26.58,-26.58,Released
+09/10/2026,97699399286,Order,649-6195928-5845619,9004665093,CLARK'S Cutting Board Cleaner 12oz,1,amazon.com.be,Amazon,Meldert,Belgium,EUR,14.64,0,0,-2.3,-3,0,0,9.34,Released
+16/10/2026,97699399286,Order,625-6070773-2703935,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.com.be,Amazon,Overijse,Belgium,EUR,12.95,0,0,-2.04,-3,0,0,7.91,Released
+21/10/2026,97699399286,Transfer,,,Bank Transfer,0,amazon.com.be,Shopify,,Belgium,EUR,0,0,0,0,0,0,-46.69,-46.69,Released
+23/10/2026,94359430114,Order,595-3055983-5742648,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.com.be,Amazon,Herk-De-Stad,Belgium,EUR,13.06,0,0,-2.04,-3,0,0,8.02,Released
+04/11/2026,94359430114,Transfer,,,Bank Transfer,0,amazon.com.be,Shopify,,Belgium,EUR,0,0,0,0,0,0,-15.93,-15.93,Released
+09/11/2026,81998137543,Order,714-5329854-2560185,9309118048,CLARK'S Cutting Board Oil 12oz,1,amazon.com.be,Amazon,Arlon,Belgium,EUR,12.95,0,0,-2.04,-3.02,0,0,7.89,Released
+30/11/2026,88141873284,Order,632-6937601-3167590,9511292253,CLARK'S Cutting Board Wax 6oz,1,amazon.com.be,Amazon,Willebroek,Belgium,EUR,14.65,0,0,-0.89,-3.02,0,0,10.74,Released
+02/12/2026,88141873284,Transfer,,,Bank Transfer,0,amazon.com.be,Shopify,,Belgium,EUR,0,0,0,0,0,0,-7.89,-7.89,Released
+07/12/2026,88549156544,Order,707-8112414-3392990,9511292253,CLARK'S Cutting Board Wax 6oz,1,amazon.com.be,Amazon,Geel,Belgium,EUR,14.65,2.47,0,-1.04,-5.53,0,0,10.55,Released
