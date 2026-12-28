@@ -1,0 +1,1031 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Global Sales Overview Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <style>
+    :root {
+      --bg: #161B33;
+      --card: #1E2547;
+      --card-hover: #252E58;
+      --border: #2E3866;
+      --text: #FFFFFF;
+      --muted: #B8C2E0;
+      --sub: #8A96BD;
+      --blue: #4DA6FF;
+      --cyan: #00CFE8;
+      --green: #28C76F;
+      --orange: #FF9F43;
+      --red: #EA5455;
+      --purple: #9E95F5;
+      --yellow: #FFD166;
+      --teal: #06D6A0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.45;
+    }
+    .app {
+      max-width: 1480px;
+      margin: 0 auto;
+      padding: 16px 20px 32px;
+    }
+    /* Top header banner */
+    .banner {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .banner h1 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+    .banner-sub {
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+    .banner-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      background: #252E58;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      padding: 7px 13px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background 0.15s, border-color 0.15s;
+    }
+    .btn:hover { background: #2F3A6D; border-color: var(--blue); }
+    .btn-primary { background: var(--blue); color: #0B1224; border-color: var(--blue); }
+    .btn-primary:hover { background: #6DB7FF; border-color: #6DB7FF; }
+
+    /* Top page tabs */
+    .tabs {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+    .tab {
+      background: var(--card);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 16px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .tab:hover { color: var(--text); border-color: var(--blue); }
+    .tab.active {
+      background: linear-gradient(135deg, #27407A, #1E2D59);
+      color: var(--text);
+      border-color: var(--blue);
+      box-shadow: 0 0 0 1px rgba(77, 166, 255, 0.35);
+    }
+
+    /* Card surface */
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+    }
+    .card-title {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .card-title span.hint {
+      font-size: 0.74rem;
+      color: var(--sub);
+      font-weight: 500;
+    }
+
+    /* KPI grids */
+    .kpi-grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-bottom: 14px; }
+    .kpi-grid-5 { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; margin-bottom: 14px; }
+    .kpi {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+    }
+    .kpi-label { font-size: 0.76rem; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: 0.03em; }
+    .kpi-value { font-size: 1.55rem; font-weight: 800; margin-top: 6px; letter-spacing: -0.02em; }
+    .kpi-sub { font-size: 0.74rem; color: var(--sub); margin-top: 2px; }
+
+    /* Chart & layout rows */
+    .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-bottom: 14px; }
+    .grid-p1-bottom { display: grid; grid-template-columns: 220px minmax(0, 1.05fr) minmax(0, 1.35fr); gap: 12px; margin-bottom: 14px; }
+    .grid-p4-charts { display: grid; grid-template-columns: minmax(0, 1.8fr) minmax(0, 1fr); gap: 12px; margin-bottom: 14px; }
+    .chart-box { position: relative; height: 280px; width: 100%; }
+    .chart-box-tall { position: relative; height: 320px; width: 100%; }
+    #worldMap { height: 320px; width: 100%; border-radius: 8px; background: #0E1326; z-index: 1; }
+
+    /* Side nav on Page 1 */
+    .side-stack { display: flex; flex-direction: column; gap: 12px; }
+    .nav-list { display: flex; flex-direction: column; gap: 6px; }
+    .nav-item {
+      background: #161B33;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      border-radius: 7px;
+      padding: 8px 11px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      text-align: left;
+      cursor: pointer;
+    }
+    .nav-item.active, .nav-item:hover { border-color: var(--blue); color: var(--text); background: #232E5A; }
+
+    /* Filter bar */
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      margin-top: 12px;
+      padding: 12px 16px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    .filter-group { display: flex; align-items: center; gap: 8px; }
+    .filter-group label { font-size: 0.78rem; color: var(--muted); font-weight: 600; }
+    select, input[type="text"] {
+      background: #161B33;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 6px 10px;
+      font-size: 0.82rem;
+      font-family: inherit;
+      outline: none;
+    }
+    select:focus, input[type="text"]:focus { border-color: var(--blue); }
+
+    /* Tables */
+    .table-wrap { overflow-x: auto; max-height: 360px; overflow-y: auto; border-radius: 8px; border: 1px solid var(--border); }
+    table { width: 100%; border-collapse: collapse; font-size: 0.81rem; }
+    thead th {
+      position: sticky; top: 0; z-index: 2;
+      background: #151B36;
+      color: var(--muted);
+      font-weight: 700;
+      text-align: left;
+      padding: 9px 10px;
+      border-bottom: 1px solid var(--border);
+      white-space: nowrap;
+      cursor: pointer;
+    }
+    thead th.num, tbody td.num { text-align: right; font-variant-numeric: tabular-nums; }
+    tbody tr { border-bottom: 1px solid rgba(46, 56, 102, 0.55); }
+    tbody tr:hover { background: var(--card-hover); }
+    tbody td { padding: 7px 10px; white-space: nowrap; }
+    .pos { color: var(--green); font-weight: 600; }
+    .neg { color: var(--red); font-weight: 600; }
+    .badge {
+      display: inline-block;
+      padding: 2px 7px;
+      border-radius: 99px;
+      font-size: 0.72rem;
+      font-weight: 700;
+    }
+    .badge-blue { background: rgba(77,166,255,0.16); color: var(--blue); }
+    .badge-green { background: rgba(40,199,111,0.16); color: var(--green); }
+    .badge-orange { background: rgba(255,159,67,0.16); color: var(--orange); }
+
+    /* Map country pill label */
+    .country-pill {
+      background: rgba(15, 23, 42, 0.88);
+      border: 1px solid #FDE047;
+      color: #FDE047;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 1px 5px;
+      border-radius: 4px;
+      white-space: nowrap;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.45);
+    }
+
+    .page-panel { display: none; }
+    .page-panel.active { display: block; }
+    .note-box {
+      font-size: 0.78rem;
+      color: var(--sub);
+      margin-top: 12px;
+      text-align: center;
+    }
+    .note-box a { color: var(--blue); text-decoration: none; }
+    .loading { padding: 60px 20px; text-align: center; color: var(--muted); font-size: 1rem; }
+
+    @media (max-width: 1100px) {
+      .kpi-grid-5, .kpi-grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .grid-2, .grid-p1-bottom, .grid-p4-charts { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 600px) {
+      .kpi-grid-5, .kpi-grid-4 { grid-template-columns: 1fr; }
+      .app { padding: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <header class="banner">
+      <div>
+        <h1 id="bannerTitle">Global Sales Overview Dashboard</h1>
+        <div class="banner-sub" id="bannerSub">Loading 185,295 transactions across 14 active markets (USD Normalized)…</div>
+      </div>
+      <div class="banner-actions">
+        <a class="btn" href="https://github.com/raghava07-Tech/Global-Sales-Overview-Dashboard" target="_blank" rel="noopener">GitHub Repo</a>
+        <a class="btn" href="https://github.com/raghava07-Tech/Global-Sales-Overview-Dashboard/blob/main/PAGE_SUMMARIES.md" target="_blank" rel="noopener">Page Summaries</a>
+        <a class="btn btn-primary" href="https://github.com/raghava07-Tech/Global-Sales-Overview-Dashboard/raw/main/Global%20Sales%20Overview%20Dashboard.pbix">Download .PBIX</a>
+      </div>
+    </header>
+
+    <nav class="tabs" id="topTabs">
+      <button class="tab active" data-page="p1">1. Sales Overview</button>
+      <button class="tab" data-page="p2">2. Profit Overview</button>
+      <button class="tab" data-page="p3">3. Profit by Products</button>
+      <button class="tab" data-page="p4">4. Settlements &amp; Cashflow</button>
+    </nav>
+
+    <div id="loading" class="loading">Loading aggregated dashboard data…</div>
+
+    <!-- PAGE 1: SALES OVERVIEW -->
+    <section id="p1" class="page-panel">
+      <div class="kpi-grid-4">
+        <div class="kpi">
+          <div class="kpi-label">Sales MoM Growth (Nov vs Oct)</div>
+          <div class="kpi-value" id="p1SalesMom" style="color:var(--cyan)">—</div>
+          <div class="kpi-sub">Full-month comparison</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Total Sales (USD)</div>
+          <div class="kpi-value" id="p1TotalSales" style="color:var(--blue)">—</div>
+          <div class="kpi-sub">Net product sales</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Profit MoM Growth (Nov vs Oct)</div>
+          <div class="kpi-value" id="p1ProfitMom" style="color:var(--green)">—</div>
+          <div class="kpi-sub">Operating profit trend</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Net Profit (USD)</div>
+          <div class="kpi-value" id="p1NetProfit" style="color:var(--green)">—</div>
+          <div class="kpi-sub">Excl. Transfer &amp; Debt</div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-title">Sales Trend (Current vs Previous Month USD) <span class="hint">Dec* through Dec 15</span></div>
+          <div class="chart-box"><canvas id="chartP1Sales"></canvas></div>
+        </div>
+        <div class="card">
+          <div class="card-title">Profit Trend (Current vs Previous Month USD) <span class="hint">Excl. Transfer &amp; Debt</span></div>
+          <div class="chart-box"><canvas id="chartP1Profit"></canvas></div>
+        </div>
+      </div>
+
+      <div class="grid-p1-bottom">
+        <div class="side-stack">
+          <div class="card">
+            <div class="card-title">Pages</div>
+            <div class="nav-list">
+              <button class="nav-item active" data-page="p1">Sales Overview</button>
+              <button class="nav-item" data-page="p2">Profit Overview</button>
+              <button class="nav-item" data-page="p3">Profit by Products</button>
+              <button class="nav-item" data-page="p4">Settlements &amp; Cashflow</button>
+            </div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-label">Total Orders</div>
+            <div class="kpi-value" id="p1Orders" style="color:var(--yellow)">—</div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-label">Units Sold</div>
+            <div class="kpi-value" id="p1Units" style="color:var(--cyan)">—</div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-title">Top 10 Products by Sales (USD)</div>
+          <div class="table-wrap" style="max-height:320px;">
+            <table>
+              <thead>
+                <tr>
+                  <th>Product</th>
+                  <th class="num">Sales (USD)</th>
+                  <th class="num">MoM %</th>
+                  <th class="num">Trend</th>
+                </tr>
+              </thead>
+              <tbody id="p1TopProducts"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-title">
+            <span>Sales by Country (Click Bubble to Filter)</span>
+            <select id="p1FulfillmentQuick" aria-label="Fulfillment Type">
+              <option value="ALL">Fulfillment: All</option>
+              <option value="Amazon">Amazon</option>
+              <option value="Shopify">Shopify</option>
+            </select>
+          </div>
+          <div id="worldMap"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 2: PROFIT OVERVIEW -->
+    <section id="p2" class="page-panel">
+      <div class="kpi-grid-5">
+        <div class="kpi"><div class="kpi-label">Gross Order Sales (USD)</div><div class="kpi-value" id="p2GrossSales" style="color:var(--blue)">—</div></div>
+        <div class="kpi"><div class="kpi-label">Total Fees (USD)</div><div class="kpi-value" id="p2TotalFees" style="color:var(--orange)">—</div></div>
+        <div class="kpi"><div class="kpi-label">Fee Rate (%)</div><div class="kpi-value" id="p2FeeRate" style="color:var(--yellow)">—</div></div>
+        <div class="kpi"><div class="kpi-label">Net Profit (USD)</div><div class="kpi-value" id="p2NetProfit" style="color:var(--green)">—</div></div>
+        <div class="kpi"><div class="kpi-label">Profit Margin (%)</div><div class="kpi-value" id="p2Margin" style="color:var(--cyan)">—</div></div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-title">Total Fees Share by Country (Pie Chart, USD)</div>
+          <div class="chart-box-tall"><canvas id="chartP2Pie"></canvas></div>
+        </div>
+        <div class="card">
+          <div class="card-title">Amazon vs Shopify: Sales, Fees &amp; Profit (USD)</div>
+          <div class="chart-box-tall"><canvas id="chartP2Channel"></canvas></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Country Profitability &amp; Fee Summary (USD) <span class="hint">16 standardized country reports</span></div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Country</th>
+                <th>Currency</th>
+                <th class="num">Orders</th>
+                <th class="num">Units</th>
+                <th class="num">Total Sales</th>
+                <th class="num">Selling Fees</th>
+                <th class="num">FBA Fees</th>
+                <th class="num">Other &amp; Tax</th>
+                <th class="num">Fee Rate %</th>
+                <th class="num">Net Profit</th>
+                <th class="num">Margin %</th>
+                <th class="num">Refund %</th>
+              </tr>
+            </thead>
+            <tbody id="p2CountryTable"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 3: PROFIT BY PRODUCTS -->
+    <section id="p3" class="page-panel">
+      <div class="kpi-grid-4">
+        <div class="kpi"><div class="kpi-label">Total Units Sold</div><div class="kpi-value" id="p3Units" style="color:var(--cyan)">—</div></div>
+        <div class="kpi"><div class="kpi-label">Total Orders</div><div class="kpi-value" id="p3Orders" style="color:var(--blue)">—</div></div>
+        <div class="kpi"><div class="kpi-label">Total Refunds</div><div class="kpi-value" id="p3Refunds" style="color:var(--orange)">—</div></div>
+        <div class="kpi"><div class="kpi-label">Refund Rate (%)</div><div class="kpi-value" id="p3RefundRate" style="color:var(--yellow)">—</div></div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-title">Top 10 Products by Net Profit (USD)</div>
+          <div class="chart-box-tall"><canvas id="chartP3Profit"></canvas></div>
+        </div>
+        <div class="card">
+          <div class="card-title">Top 10 Products by Refund Count</div>
+          <div class="chart-box-tall"><canvas id="chartP3Refunds"></canvas></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">
+          <span>SKU Profitability &amp; Refund Breakdown (USD)</span>
+          <input type="text" id="skuSearch" placeholder="Search SKU or product…" />
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>SKU</th>
+                <th>Product</th>
+                <th class="num">Units</th>
+                <th class="num">Orders</th>
+                <th class="num">Refunds</th>
+                <th class="num">Refund %</th>
+                <th class="num">Sales (USD)</th>
+                <th class="num">Selling Fees</th>
+                <th class="num">FBA Fees</th>
+                <th class="num">Net Profit</th>
+                <th class="num">Margin %</th>
+              </tr>
+            </thead>
+            <tbody id="p3SkuTable"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 4: SETTLEMENTS & CASHFLOW -->
+    <section id="p4" class="page-panel">
+      <div class="kpi-grid-4">
+        <div class="kpi"><div class="kpi-label">Net Operating Profit (USD)</div><div class="kpi-value" id="p4Profit" style="color:var(--green)">—</div></div>
+        <div class="kpi"><div class="kpi-label">Bank Transfers (USD)</div><div class="kpi-value" id="p4Transfers" style="color:var(--blue)">—</div></div>
+        <div class="kpi"><div class="kpi-label">Deferred Amount (USD)</div><div class="kpi-value" id="p4Deferred" style="color:var(--orange)">—</div></div>
+        <div class="kpi"><div class="kpi-label">Refund Amount (USD)</div><div class="kpi-value" id="p4RefundAmt" style="color:var(--red)">—</div></div>
+      </div>
+
+      <div class="grid-p4-charts">
+        <div class="card">
+          <div class="card-title">Monthly Net Profit by Status (Released vs Deferred, USD)</div>
+          <div class="chart-box-tall"><canvas id="chartP4Monthly"></canvas></div>
+        </div>
+        <div class="card">
+          <div class="card-title">Released vs Deferred Share (USD)</div>
+          <div class="chart-box-tall"><canvas id="chartP4Donut"></canvas></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">
+          <span>Settlement Window Summary (Biweekly 14-Day Periods)</span>
+          <input type="text" id="settSearch" placeholder="Filter settlement ID or country…" />
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Country</th>
+                <th>Settlement ID</th>
+                <th>Currency</th>
+                <th>Period Start</th>
+                <th>Period End</th>
+                <th class="num">Orders</th>
+                <th class="num">Net Profit (USD)</th>
+                <th class="num">Bank Transfers (USD)</th>
+                <th class="num">Deferred (USD)</th>
+              </tr>
+            </thead>
+            <tbody id="p4SettTable"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- SHARED BOTTOM FILTER BAR -->
+    <div class="filters">
+      <div class="filter-group">
+        <label for="fCountry">Filter Country:</label>
+        <select id="fCountry"><option value="ALL">All Countries</option></select>
+      </div>
+      <div class="filter-group">
+        <label for="fFulfillment">Fulfillment Type:</label>
+        <select id="fFulfillment">
+          <option value="ALL">All Channels</option>
+          <option value="Amazon">Amazon</option>
+          <option value="Shopify">Shopify</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label for="fStatus">Transaction Status:</label>
+        <select id="fStatus">
+          <option value="ALL">All Statuses</option>
+          <option value="Released">Released</option>
+          <option value="Deferred">Deferred</option>
+        </select>
+      </div>
+      <button class="btn" id="resetFilters">Reset Filters</button>
+    </div>
+
+    <div class="note-box">
+      USD values are normalized using the placeholder <code>Fx_Rates</code> table inside <code>Global Sales Overview Dashboard.pbix</code>.
+      Source &amp; docs: <a href="https://github.com/raghava07-Tech/Global-Sales-Overview-Dashboard" target="_blank" rel="noopener">raghava07-Tech/Global-Sales-Overview-Dashboard</a>.
+    </div>
+  </div>
+
+  <script>
+    const COUNTRY_COORDS = {
+      "United States": [39.5, -98.35],
+      "Canada": [56.13, -106.35],
+      "United Kingdom": [54.0, -2.5],
+      "Germany": [51.17, 10.45],
+      "France": [46.23, 2.21],
+      "Spain": [40.46, -3.75],
+      "Mexico": [23.63, -102.55],
+      "Italy": [41.87, 12.57],
+      "Netherlands": [52.13, 5.29],
+      "Belgium": [50.5, 4.47],
+      "Sweden": [60.13, 18.64],
+      "Turkiye": [38.96, 35.24],
+      "Poland": [51.92, 19.15],
+      "Saudi Arabia": [23.89, 45.08],
+      "Brazil": [-14.24, -51.93],
+      "Ireland": [53.41, -8.24]
+    };
+
+    const MONTH_LABELS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec*"];
+    const THEME = {
+      blue: "#4DA6FF", cyan: "#00CFE8", green: "#28C76F",
+      orange: "#FF9F43", purple: "#9E95F5", teal: "#06D6A0",
+      red: "#EA5455", yellow: "#FFD166", muted: "#B8C2E0",
+      grid: "rgba(46, 56, 102, 0.7)", card: "#1E2547", border: "#2E3866"
+    };
+
+    Chart.defaults.color = THEME.muted;
+    Chart.defaults.font.family = "Inter, sans-serif";
+    Chart.defaults.font.size = 11;
+
+    let DATA = null;
+    let charts = {};
+    let map = null;
+    let mapLayer = null;
+    let state = { page: "p1", country: "ALL", fulfillment: "ALL", status: "ALL", skuQuery: "", settQuery: "" };
+
+    const fmtMoney = (v) => (v < 0 ? "-$" : "$") + Math.abs(v).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    const fmtK = (v) => {
+      const s = v < 0 ? "-$" : "$";
+      const a = Math.abs(v);
+      if (a >= 1e6) return s + (a / 1e6).toFixed(2) + "M";
+      if (a >= 1e3) return s + (a / 1e3).toFixed(1) + "K";
+      return s + Math.round(a).toLocaleString("en-US");
+    };
+    const fmtInt = (v) => Math.round(v).toLocaleString("en-US");
+    const fmtPct = (v) => (isFinite(v) ? v.toFixed(2) + "%" : "—");
+    const shortName = (s, n = 26) => {
+      const c = (s || "").replace("CLARK'S ", "");
+      return c.length <= n ? c : c.slice(0, n - 1) + "…";
+    };
+
+    function matchesFilters(country, ful, st) {
+      if (state.country !== "ALL" && country !== state.country) return false;
+      if (state.fulfillment !== "ALL" && ful !== state.fulfillment) return false;
+      if (state.status !== "ALL" && st !== state.status) return false;
+      return true;
+    }
+
+    function upsertChart(id, cfg) {
+      if (charts[id]) { charts[id].destroy(); }
+      const el = document.getElementById(id);
+      if (!el) return;
+      charts[id] = new Chart(el, cfg);
+    }
+
+    function initMap() {
+      if (map) return;
+      map = L.map("worldMap", { zoomControl: true, scrollWheelZoom: false }).setView([28, -10], 2);
+      L.tileLayer("https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png", {
+        attribution: "&copy; OpenStreetMap &copy; CARTO",
+        maxZoom: 8
+      }).addTo(map);
+      mapLayer = L.layerGroup().addTo(map);
+    }
+
+    function renderAll() {
+      if (!DATA) return;
+      const months = DATA.meta.months;
+      const mSales = Object.fromEntries(months.map(m => [m, 0]));
+      const mProfit = Object.fromEntries(months.map(m => [m, 0]));
+      const mRel = Object.fromEntries(months.map(m => [m, 0]));
+      const mDfd = Object.fromEntries(months.map(m => [m, 0]));
+      const byCountry = {};
+      const byChannel = { Amazon: { sales: 0, fees: 0, profit: 0 }, Shopify: { sales: 0, fees: 0, profit: 0 } };
+      const tot = { rows: 0, orders: 0, units: 0, refunds: 0, gs: 0, sales: 0, ramt: 0, sf: 0, ff: 0, otf: 0, oth: 0, profit: 0, tr: 0, dfd: 0, rel: 0 };
+
+      for (const c of DATA.meta.countries) {
+        byCountry[c] = { currency: DATA.meta.countryCurrency[c] || "", orders: 0, units: 0, refunds: 0, gs: 0, sales: 0, sf: 0, ff: 0, otf: 0, oth: 0, profit: 0 };
+      }
+
+      for (const r of DATA.cube) {
+        const [country, ful, st, ym, rows, orders, units, refunds, gs, ps, ramt, sf, ff, otf, oth, prof, tr, dfd, rel] = r;
+        if (!matchesFilters(country, ful, st)) continue;
+        const fees = sf + ff + otf;
+        tot.rows += rows; tot.orders += orders; tot.units += units; tot.refunds += refunds;
+        tot.gs += gs; tot.sales += ps; tot.ramt += ramt;
+        tot.sf += sf; tot.ff += ff; tot.otf += otf; tot.oth += oth;
+        tot.profit += prof; tot.tr += tr; tot.dfd += dfd; tot.rel += rel;
+
+        mSales[ym] += ps; mProfit[ym] += prof; mRel[ym] += rel; mDfd[ym] += dfd;
+        const bc = byCountry[country];
+        if (bc) {
+          bc.orders += orders; bc.units += units; bc.refunds += refunds; bc.gs += gs;
+          bc.sales += ps; bc.sf += sf; bc.ff += ff; bc.otf += otf; bc.oth += oth; bc.profit += prof;
+        }
+        if (byChannel[ful]) {
+          byChannel[ful].sales += ps; byChannel[ful].fees += fees; byChannel[ful].profit += prof;
+        }
+      }
+
+      const totalFees = tot.sf + tot.ff + tot.otf;
+      const feeRate = tot.gs > 0 ? Math.abs(totalFees) / tot.gs * 100 : 0;
+      const margin = tot.sales > 0 ? tot.profit / tot.sales * 100 : 0;
+      const refRate = tot.orders > 0 ? tot.refunds / tot.orders * 100 : 0;
+
+      // Dynamic banner
+      const scope = `${state.country === "ALL" ? "All Countries" : state.country} · ${state.fulfillment === "ALL" ? "Amazon & Shopify" : state.fulfillment} · ${state.status === "ALL" ? "All Statuses" : state.status}`;
+      document.getElementById("bannerSub").textContent = `${DATA.meta.dateRange}  |  ${scope}  |  ${fmtInt(tot.rows)} rows (USD normalized)`;
+
+      // Sync quick fulfillment dropdown with shared filter
+      document.getElementById("p1FulfillmentQuick").value = state.fulfillment;
+
+      // SKU rollup
+      const skuMap = {};
+      for (const r of DATA.skuCube) {
+        const [country, ful, st, sku, orders, units, refunds, sales, sf, ff, profit] = r;
+        if (!matchesFilters(country, ful, st)) continue;
+        if (!skuMap[sku]) skuMap[sku] = { sku, desc: DATA.meta.skuDesc[sku] || sku, orders: 0, units: 0, refunds: 0, sales: 0, sf: 0, ff: 0, profit: 0 };
+        const s = skuMap[sku];
+        s.orders += orders; s.units += units; s.refunds += refunds;
+        s.sales += sales; s.sf += sf; s.ff += ff; s.profit += profit;
+      }
+      const skuList = Object.values(skuMap);
+
+      // ----- PAGE 1 -----
+      const sArr = months.map(m => mSales[m]);
+      const pArr = months.map(m => mProfit[m]);
+      const sPrev = [null, ...sArr.slice(0, -1)];
+      const pPrev = [null, ...pArr.slice(0, -1)];
+      const sMom = mSales["2026-10"] > 0 ? (mSales["2026-11"] - mSales["2026-10"]) / mSales["2026-10"] * 100 : 0;
+      const pMom = mProfit["2026-10"] > 0 ? (mProfit["2026-11"] - mProfit["2026-10"]) / mProfit["2026-10"] * 100 : 0;
+
+      document.getElementById("p1SalesMom").textContent = (sMom >= 0 ? "+" : "") + sMom.toFixed(1) + "%";
+      document.getElementById("p1TotalSales").textContent = fmtMoney(tot.sales);
+      document.getElementById("p1ProfitMom").textContent = (pMom >= 0 ? "+" : "") + pMom.toFixed(1) + "%";
+      document.getElementById("p1NetProfit").textContent = fmtMoney(tot.profit);
+      document.getElementById("p1Orders").textContent = fmtInt(tot.orders);
+      document.getElementById("p1Units").textContent = fmtInt(tot.units);
+
+      upsertChart("chartP1Sales", {
+        type: "line",
+        data: {
+          labels: MONTH_LABELS,
+          datasets: [
+            { label: "Total Sales (USD)", data: sArr, borderColor: THEME.blue, backgroundColor: "rgba(77,166,255,0.14)", fill: true, tension: 0.25, pointRadius: 4 },
+            { label: "Previous Month", data: sPrev, borderColor: THEME.muted, borderDash: [5, 4], tension: 0.25, pointRadius: 2 }
+          ]
+        },
+        options: {
+          responsive: true, maintainAspectRatio: false,
+          scales: {
+            y: { beginAtZero: true, grid: { color: THEME.grid }, ticks: { callback: v => fmtK(v) } },
+            x: { grid: { display: false } }
+          },
+          plugins: { tooltip: { callbacks: { label: c => `${c.dataset.label}: ${fmtMoney(c.parsed.y)}` } } }
+        }
+      });
+
+      upsertChart("chartP1Profit", {
+        type: "line",
+        data: {
+          labels: MONTH_LABELS,
+          datasets: [
+            { label: "Net Profit (USD)", data: pArr, borderColor: THEME.green, backgroundColor: "rgba(40,199,111,0.14)", fill: true, tension: 0.25, pointRadius: 4 },
+            { label: "Previous Month", data: pPrev, borderColor: THEME.muted, borderDash: [5, 4], tension: 0.25, pointRadius: 2 }
+          ]
+        },
+        options: {
+          responsive: true, maintainAspectRatio: false,
+          scales: {
+            y: { beginAtZero: true, grid: { color: THEME.grid }, ticks: { callback: v => fmtK(v) } },
+            x: { grid: { display: false } }
+          },
+          plugins: { tooltip: { callbacks: { label: c => `${c.dataset.label}: ${fmtMoney(c.parsed.y)}` } } }
+        }
+      });
+
+      const top10Sales = [...skuList].sort((a, b) => b.sales - a.sales).slice(0, 10);
+      document.getElementById("p1TopProducts").innerHTML = top10Sales.map(s => {
+        const mom = DATA.meta.skuMom[s.sku] || 0;
+        const cls = mom >= 0 ? "pos" : "neg";
+        const arrow = mom >= 0 ? "▲" : "▼";
+        return `<tr>
+          <td title="${s.desc}">${shortName(s.desc, 28)}</td>
+          <td class="num">${fmtMoney(s.sales)}</td>
+          <td class="num ${cls}">${mom >= 0 ? "+" : ""}${mom.toFixed(1)}%</td>
+          <td class="num ${cls}">${arrow}</td>
+        </tr>`;
+      }).join("");
+
+      // Update world map bubbles
+      if (state.page === "p1") {
+        initMap();
+        mapLayer.clearLayers();
+        const maxCSales = Math.max(1, ...Object.values(byCountry).map(v => v.sales));
+        for (const [country, v] of Object.entries(byCountry)) {
+          const coords = COUNTRY_COORDS[country];
+          if (!coords || v.sales <= 0) continue;
+          const r = 7 + Math.sqrt(v.sales / maxCSales) * 24;
+          const marker = L.circleMarker(coords, {
+            radius: r, color: "#FDE047", weight: 1.5,
+            fillColor: state.country === country ? THEME.orange : THEME.blue,
+            fillOpacity: 0.72
+          }).bindTooltip(`<strong>${country}</strong><br/>Sales: ${fmtMoney(v.sales)}<br/>Profit: ${fmtMoney(v.profit)}<br/>Orders: ${fmtInt(v.orders)}`, { sticky: true });
+          marker.on("click", () => {
+            state.country = (state.country === country) ? "ALL" : country;
+            document.getElementById("fCountry").value = state.country;
+            renderAll();
+          });
+          marker.addTo(mapLayer);
+          L.marker(coords, {
+            interactive: false,
+            icon: L.divIcon({ className: "", html: `<div class="country-pill">${country}</div>`, iconAnchor: [-8, 10] })
+          }).addTo(mapLayer);
+        }
+        setTimeout(() => map.invalidateSize(), 60);
+      }
+
+      // ----- PAGE 2 -----
+      document.getElementById("p2GrossSales").textContent = fmtK(tot.gs);
+      document.getElementById("p2TotalFees").textContent = fmtK(totalFees);
+      document.getElementById("p2FeeRate").textContent = fmtPct(feeRate);
+      document.getElementById("p2NetProfit").textContent = fmtK(tot.profit);
+      document.getElementById("p2Margin").textContent = fmtPct(margin);
+
+      const feeEntries = Object.entries(byCountry).map(([k, v]) => [k, Math.abs(v.sf + v.ff + v.otf)]).filter(e => e[1] > 0).sort((a, b) => b[1] - a[1]);
+      const pieTop = feeEntries.slice(0, 3);
+      const pieOther = feeEntries.slice(3).reduce((acc, e) => acc + e[1], 0);
+      const pieLabels = pieTop.map(e => e[0]).concat(pieOther > 0 ? ["Other Markets"] : []);
+      const pieVals = pieTop.map(e => e[1]).concat(pieOther > 0 ? [pieOther] : []);
+
+      upsertChart("chartP2Pie", {
+        type: "pie",
+        data: {
+          labels: pieLabels,
+          datasets: [{ data: pieVals, backgroundColor: [THEME.blue, THEME.orange, THEME.purple, THEME.teal], borderColor: "#161B33", borderWidth: 2 }]
+        },
+        options: {
+          responsive: true, maintainAspectRatio: false,
+          plugins: {
+            legend: { position: "bottom" },
+            tooltip: { callbacks: { label: c => `${c.label}: ${fmtMoney(c.parsed)}` } }
+          }
+        }
+      });
+
+      upsertChart("chartP2Channel", {
+        type: "bar",
+        data: {
+          labels: ["Amazon", "Shopify"],
+          datasets: [
+            { label: "Total Sales (USD)", data: [byChannel.Amazon.sales, byChannel.Shopify.sales], backgroundColor: THEME.blue },
+            { label: "Total Fees (abs USD)", data: [Math.abs(byChannel.Amazon.fees), Math.abs(byChannel.Shopify.fees)], backgroundColor: THEME.orange },
+            { label: "Net Profit (USD)", data: [byChannel.Amazon.profit, byChannel.Shopify.profit], backgroundColor: THEME.green }
+          ]
+        },
+        options: {
+          responsive: true, maintainAspectRatio: false,
+          scales: {
+            y: { grid: { color: THEME.grid }, ticks: { callback: v => fmtK(v) } },
+            x: { grid: { display: false } }
+          },
+          plugins: { tooltip: { callbacks: { label: c => `${c.dataset.label}: ${fmtMoney(c.parsed.y)}` } } }
+        }
+      });
+
+      const cRows = Object.entries(byCountry).sort((a, b) => b[1].sales - a[1].sales);
+      document.getElementById("p2CountryTable").innerHTML = cRows.map(([name, v]) => {
+        const fr = v.gs > 0 ? Math.abs(v.sf + v.ff + v.otf) / v.gs * 100 : 0;
+        const mg = v.sales > 0 ? v.profit / v.sales * 100 : 0;
+        const rr = v.orders > 0 ? v.refunds / v.orders * 100 : 0;
+        return `<tr>
+          <td><strong>${name}</strong></td>
+          <td><span class="badge badge-blue">${v.currency}</span></td>
+          <td class="num">${fmtInt(v.orders)}</td>
+          <td class="num">${fmtInt(v.units)}</td>
+          <td class="num">${fmtMoney(v.sales)}</td>
+          <td class="num">${fmtMoney(v.sf)}</td>
+          <td class="num">${fmtMoney(v.ff)}</td>
+          <td class="num">${fmtMoney(v.oth)}</td>
+          <td class="num">${v.gs > 0 ? fr.toFixed(1) + "%" : "—"}</td>
+          <td class="num ${v.profit >= 0 ? "pos" : "neg"}">${fmtMoney(v.profit)}</td>
+          <td class="num ${mg >= 0 ? "pos" : "neg"}">${v.sales > 0 ? mg.toFixed(1) + "%" : "—"}</td>
+          <td class="num">${v.orders > 0 ? rr.toFixed(2) + "%" : "—"}</td>
+        </tr>`;
+      }).join("");
+
+      // ----- PAGE 3 -----
+      document.getElementById("p3Units").textContent = fmtInt(tot.units);
+      document.getElementById("p3Orders").textContent = fmtInt(tot.orders);
+      document.getElementById("p3Refunds").textContent = fmtInt(tot.refunds);
+      document.getElementById("p3RefundRate").textContent = fmtPct(refRate);
+
+      const top10Prof = [...skuList].sort((a, b) => b.profit - a.profit).slice(0, 10);
+      upsertChart("chartP3Profit", {
+        type: "bar",
+        data: {
+          labels: top10Prof.map(s => shortName(s.desc, 20)),
+          datasets: [{ label: "Net Profit (USD)", data: top10Prof.map(s => s.profit), backgroundColor: THEME.green, borderRadius: 4 }]
+        },
+        options: {
+          responsive: true, maintainAspectRatio: false,
+          scales: {
+            y: { beginAtZero: true, grid: { color: THEME.grid }, ticks: { callback: v => fmtK(v) } },
+            x: { grid: { display: false }, ticks: { maxRotation: 35, minRotation: 20 } }
+          },
+          plugins: {
+            legend: { display: false },
+            tooltip: { callbacks: { label: c => fmtMoney(c.parsed.y) } }
+          }
+        }
+      });
+
+      const top10Ref = [...skuList].sort((a, b) => b.refunds - a.refunds).slice(0, 10);
+      upsertChart("chartP3Refunds", {
+        type: "bar",
+        data: {
+          labels: top10Ref.map(s => shortName(s.desc, 28)),
+          datasets: [{ label: "Refund Count", data: top10Ref.map(s => s.refunds), backgroundColor: THEME.orange, borderRadius: 4 }]
+        },
+        options: {
+          indexAxis: "y",
+          responsive: true, maintainAspectRatio: false,
+          scales: {
+            x: { beginAtZero: true, grid: { color: THEME.grid } },
+            y: { grid: { display: false } }
+          },
+          plugins: { legend: { display: false } }
+        }
+      });
+
+      const q = state.skuQuery.toLowerCase();
+      const filteredSkus = skuList
+        .filter(s => !q || s.sku.toLowerCase().includes(q) || s.desc.toLowerCase().includes(q))
+        .sort((a, b) => b.profit - a.profit);
+      document.getElementById("p3SkuTable").innerHTML = filteredSkus.map(s => {
+        const rr = s.orders > 0 ? s.refunds / s.orders * 100 : 0;
+        const mg = s.sales > 0 ? s.profit / s.sales * 100 : 0;
+        return `<tr>
+          <td><code>${s.sku}</code></td>
+          <td>${s.desc}</td>
+          <td class="num">${fmtInt(s.units)}</td>
+          <td class="num">${fmtInt(s.orders)}</td>
+          <td class="num">${fmtInt(s.refunds)}</td>
+          <td class="num">${s.orders > 0 ? rr.toFixed(2) + "%" : "—"}</td>
+          <td class="num">${fmtMoney(s.sales)}</td>
+          <td class="num">${fmtMoney(s.sf)}</td>
+          <td class="num">${fmtMoney(s.ff)}</td>
+          <td class="num ${s.profit >= 0 ? "pos" : "neg"}">${fmtMoney(s.profit)}</td>
+          <td class="num ${mg >= 0 ? "pos" : "neg"}">${s.sales > 0 ? mg.toFixed(1) + "%" : "—"}</td>
+        </tr>`;
+      }).join("");
+
+      // ----- PAGE 4 -----
+      document.getElementById("p4Profit").textContent = fmtMoney(tot.profit);
+      document.getElementById("p4Transfers").textContent = fmtMoney(tot.tr);
+      document.getElementById("p4Deferred").textContent = fmtMoney(tot.dfd);
+      document.getElementById("p4RefundAmt").textContent = fmtMoney(tot.ramt);
+
+      upsertChart("chartP4Monthly", {
+        type: "bar",
+        data: {
+          labels: MONTH_LABELS,
+          datasets: [
+            { label: "Released", data: months.map(m => mRel[m]), backgroundColor: THEME.green, borderRadius: 3 },
+            { label: "Deferred", data: months.map(m => mDfd[m]), backgroundColor: THEME.orange, borderRadius: 3 }
+          ]
+        },
+        options: {
+          responsive: true, maintainAspectRatio: false,
+          scales: {
+            y: { grid: { color: THEME.grid }, ticks: { callback: v => fmtK(v) } },
+            x: { grid: { display: false } }
+          },
+          plugins: { tooltip: { callbacks: { label: c => `${c.dataset.label}: ${fmtMoney(c.parsed.y)}` } } }
+        }
+      });
+
+      upsertChart("chartP4Donut", {
+        type: "doughnut",
+        data: {
+          labels: ["Released", "Deferred"],
+          datasets: [{ data: [Math.max(0, tot.rel), Math.max(0, tot.dfd)], backgroundColor: [THEME.green, THEME.orange], borderColor: "#161B33", borderWidth: 3 }]
+        },
+        options: {
+          responsive: true, maintainAspectRatio: false, cutout: "62%",
+          plugins: {
+            legend: { position: "bottom" },
+            tooltip: { callbacks: { label: c => `${c.label}: ${fmtMoney(c.parsed)}` } }
+          }
+        }
+      });
+
+      const sq = state.settQuery.toLowerCase();
+      const sRows = [];
+      for (const [country, id, curr, start, end, fsMap] of DATA.settlements) {
+        if (state.country !== "ALL" && country !== state.country) continue;
+        if (sq && !id.toLowerCase().includes(sq) && !country.toLowerCase().includes(sq)) continue;
+        let o = 0, p = 0, tr = 0, df = 0, matched = false;
+        for (const [k, vals] of Object.entries(fsMap)) {
+          const [ful, st] = k.split("|");
+          if (state.fulfillment !== "ALL" && ful !== state.fulfillment) continue;
+          if (state.status !== "ALL" && st !== state.status) continue;
+          matched = true;
+          o += vals[0]; p += vals[1]; tr += vals[2]; df += vals[3];
+        }
+        if (matched) sRows.push({ country, id, curr, start, end, o, p, tr, df });
+      }
+      document.getElementById("p4SettTable").innerHTML = sRows.map(s => `<tr>
+        <td><strong>${s.country}</strong></td>
+        <td><code>${s.id}</code></td>
+        <td><span class="badge badge-blue">${s.curr}</span></td>
+        <td>${s.start}</td>
+        <td>${s.end}</td>
+        <td class="num">${fmtInt(s.o)}</td>
+        <td class="num ${s.p >= 0 ? "pos" : "neg"}">${fmtMoney(s.p)}</td>
+        <td class="num">${fmtMoney(s.tr)}</td>
+        <td class="num">${s.df !== 0 ? `<span class="badge badge-orange">${fmtMoney(s.df)}</span>` : "$0.00"}</td>
+      </tr>`).join("");
+    }
+
+    function switchPage(pageId) {
+      state.page = pageId;
+      document.querySelectorAll(".page-panel").forEach(el => el.classList.toggle("active", el.id === pageId));
+      document.querySelectorAll("[data-page]").forEach(btn => btn.classList.toggle("active", btn.dataset.page === pageId));
+      renderAll();
+    }
+
+    document.querySelectorAll("[data-page]").forEach(btn => {
+      btn.addEventListener("click", () => switchPage(btn.dataset.page));
+    });
+    document.getElementById("fCountry").addEventListener("change", e => { state.country = e.target.value; renderAll(); });
+    document.getElementById("fFulfillment").addEventListener("change", e => { state.fulfillment = e.target.value; renderAll(); });
+    document.getElementById("p1FulfillmentQuick").addEventListener("change", e => {
+      state.fulfillment = e.target.value;
+      document.getElementById("fFulfillment").value = state.fulfillment;
+      renderAll();
+    });
+    document.getElementById("fStatus").addEventListener("change", e => { state.status = e.target.value; renderAll(); });
+    document.getElementById("skuSearch").addEventListener("input", e => { state.skuQuery = e.target.value; renderAll(); });
+    document.getElementById("settSearch").addEventListener("input", e => { state.settQuery = e.target.value; renderAll(); });
+    document.getElementById("resetFilters").addEventListener("click", () => {
+      state.country = "ALL"; state.fulfillment = "ALL"; state.status = "ALL";
+      state.skuQuery = ""; state.settQuery = "";
+      document.getElementById("fCountry").value = "ALL";
+      document.getElementById("fFulfillment").value = "ALL";
+      document.getElementById("fStatus").value = "ALL";
+      document.getElementById("skuSearch").value = "";
+      document.getElementById("settSearch").value = "";
+      renderAll();
+    });
+
+    fetch("./dashboard_data.json")
+      .then(r => r.json())
+      .then(d => {
+        DATA = d;
+        const fc = document.getElementById("fCountry");
+        d.meta.countries.forEach(c => {
+          const opt = document.createElement("option");
+          opt.value = c; opt.textContent = c;
+          fc.appendChild(opt);
+        });
+        document.getElementById("loading").style.display = "none";
+        document.getElementById("p1").classList.add("active");
+        renderAll();
+      })
+      .catch(err => {
+        document.getElementById("loading").textContent = "Failed to load dashboard_data.json: " + err;
+      });
+  </script>
+</body>
+</html>
