@@ -1,80 +1,86 @@
-# Dashboard Page-by-Page Summary
+# Page-by-Page Dashboard Summary
 
-Detailed breakdown of every page, KPI card, chart, table, slicer, and key insight inside **`Global Sales Overview Dashboard.pbix`** (`4` pages · `46` visuals · `1920 × 1080` Dark Slate theme).
-
----
-
-## Page 1: `Sales Overview` (`13` Visuals)
-
-**Purpose:** Executive snapshot of top-line revenue, operating profit momentum, top-selling products, and global sales distribution across `Amazon` and `Shopify`.
-
-| Region | Visual Type | Title / Metric | Fields Used | Purpose / Insight |
-| :--- | :--- | :--- | :--- | :--- |
-| Top Banner | `card` | Dynamic Title Banner | `_Measures[Dashboard Title]` | Displays active country filter, fulfillment filter, and selected date range (`01 Jan 2026` – `15 Dec 2026`). |
-| Top-Left KPI 1 | `card` | `Sales MoM Growth (%)` | `_Measures[Sales MoM Pct]` | Tracks month-over-month sales percentage change (`#38BDF8`). |
-| Top-Left KPI 2 | `card` | `Total Sales (USD)` | `_Measures[Total Sales USD]` | Net product sales normalized to USD (`$3,353,069.52` full period). |
-| Top-Left Chart | `lineChart` | `Sales Trend (Current vs Previous Month USD)` | `Dim_Date[MonthYear]`, `Total Sales USD`, `Sales Previous Month USD` | Highlights seasonal peaks in **January (`$345.9K`)** and **November (`$371.8K`)**. |
-| Top-Right KPI 1 | `card` | `Profit MoM Growth (%)` | `_Measures[Profit MoM Pct]` | Tracks month-over-month operating profit percentage change (`#22C55E`). |
-| Top-Right KPI 2 | `card` | `Net Profit (USD)` | `_Measures[Net Profit USD]` | Net operating proceeds excluding `Transfer` & `Debt` (`$1,490,574.99` full period). |
-| Top-Right Chart | `lineChart` | `Profit Trend (Current vs Previous Month USD)` | `Dim_Date[MonthYear]`, `Net Profit USD`, `Profit Previous Month USD` | Compares monthly profit momentum against prior month. |
-| Bottom-Left Nav | `pageNavigator` | `Pages` | Auto-generated tabs | Vertical navigation between all 4 dashboard pages. |
-| Bottom-Left KPI 1 | `card` | `Total Orders` | `_Measures[Order Count]` | Total `Order` rows (`176,032`). |
-| Bottom-Left KPI 2 | `card` | `Units Sold` | `_Measures[Units Sold]` | Total units ordered (`180,046`). |
-| Bottom-Middle | `tableEx` | `Top 10 Products by Sales (USD)` | `Dim_Products[description]`, `Total Sales USD`, `Sales MoM Pct`, `Sales Trend Arrow` | Top 10 SKUs filtered via Top N (`CLARK'S Cutting Board Oil 12oz` leads at `$680,532.83`). |
-| Bottom-Right | `map` | `Sales by Country (Pie = Amazon vs Shopify)` | `Transactions[Country]`, `Transactions[fulfillment]`, `Total Sales USD` | Dark world map with clickable country pie bubbles and `#FDE047` country labels on `#0F172A` pills. |
-| Map Corner | `slicer` | `Fulfillment Type` | `Transactions[fulfillment]` | Dropdown slicer placed at the top-right corner of the map (`Amazon` / `Shopify`). |
+A visual walkthrough of all 4 pages in **`Global Sales Overview Dashboard.pbix`**, explaining what each chart shows and the main takeaways.
 
 ---
 
-## Page 2: `Profit Overview` (`12` Visuals)
+## Page 1: Sales Overview
 
-**Purpose:** Deep dive into marketplace fees, channel economics (`Amazon` vs. `Shopify`), and country-level profitability.
+This is the main landing page. It gives a quick snapshot of revenue, profit, order volume, top products, and sales by country.
 
-| Region | Visual Type | Title / Metric | Fields Used | Purpose / Insight |
-| :--- | :--- | :--- | :--- | :--- |
-| Header | `textbox` | `Profit & Fee Overview (USD Normalized)` | Static title | Page title banner. |
-| KPI 1 | `card` | `Gross Order Sales (USD)` | `_Measures[Gross Order Sales USD]` | Full-period gross order revenue (`$3,423,154.32`). |
-| KPI 2 | `card` | `Total Fees (USD)` | `_Measures[Total Marketplace Fees USD]` | Combined selling, FBA, and other transaction fees (`-$1,770,263.29`). |
-| KPI 3 | `card` | `Fee Rate (%)` | `_Measures[Fee Rate Pct]` | Fees as % of gross order sales (`51.71%`). |
-| KPI 4 | `card` | `Net Profit (USD)` | `_Measures[Net Profit USD]` | Net operating profit (`$1,490,574.99`). |
-| KPI 5 | `card` | `Profit Margin (%)` | `_Measures[Profit Margin Pct]` | Net profit as % of net sales (`44.45%`). |
-| Middle-Left | `pieChart` | `Total Fees Share by Country (Pie Chart, USD)` | `Transactions[Country]`, `Total Marketplace Fees USD` | Shows fee concentration led by United States (`-$1,516,197.21`) and Canada (`-$215,120.15`). |
-| Middle-Right | `clusteredColumnChart` | `Amazon vs Shopify: Sales, Fees & Profit (USD)` | `Transactions[fulfillment]`, `Total Sales USD`, `Total Marketplace Fees USD`, `Net Profit USD` | Separates fulfilled orders (`Amazon`) from non-order fees/adjustments (`Shopify`). |
-| Bottom Table | `tableEx` | `Country Profitability & Fee Summary (USD)` | `Country`, `Currency`, `Order Count`, `Units Sold`, `Total Sales USD`, `Selling Fees USD`, `FBA Fees USD`, `Other and Net Tax USD`, `Fee Rate Pct`, `Net Profit USD`, `Profit Margin Pct`, `Refund Rate Pct` | Full 14-market profitability matrix. Highlights **Canada (`54.0%` margin)** vs. **UK (`28.9%`)** and **Turkiye (`-136.1%`)**. |
-| Bottom Slicers | `3× slicer` | `Country`, `Fulfillment Type`, `Transaction Status` | `Transactions[Country]`, `Transactions[fulfillment]`, `Transactions[Transaction Status]` | Bottom filter bar. |
+### Visuals on this page
 
----
+![Sales and Profit Trend](./images/page1_sales_profit_trend.png)
 
-## Page 3: `Profit by Products` (`10` Visuals)
+1. **Sales Trend (Line Chart):** Plots monthly net product sales against the previous month. Peak months are **January ($345.9K)** and **November ($371.8K)**; December covers transactions through Dec 15 ($244.3K).
+2. **Profit Trend (Line Chart):** Plots monthly net operating profit (excluding bank transfers and debt rows) against the previous month. Profit peaked in **January ($201.5K)** and **March ($186.2K)**.
 
-**Purpose:** SKU-level profitability, volume, and refund analysis across all `61` anonymized SKUs.
+![Top 10 Products by Sales](./images/page1_top10_products.png)
 
-| Region | Visual Type | Title / Metric | Fields Used | Purpose / Insight |
-| :--- | :--- | :--- | :--- | :--- |
-| Header | `textbox` | `Product Portfolio & Refund Analysis` | Static title | Page title banner. |
-| KPI 1 | `card` | `Total Units Sold` | `_Measures[Units Sold]` | `180,046` units sold. |
-| KPI 2 | `card` | `Total Orders` | `_Measures[Order Count]` | `176,032` orders. |
-| KPI 3 | `card` | `Total Refunds` | `_Measures[Refund Count]` | `3,425` refunds. |
-| KPI 4 | `card` | `Refund Rate (%)` | `_Measures[Refund Rate Pct]` | `1.95%` overall refund rate. |
-| Middle-Left | `clusteredColumnChart` | `Top 10 Products by Net Profit (USD)` | `Dim_Products[description]`, `Net Profit USD` | Green (`#22C55E`) vertical column chart, Top 10 filtered by profit. |
-| Middle-Right | `clusteredBarChart` | `Top 10 Products by Refund Count` | `Dim_Products[description]`, `Refund Count` | Horizontal bar chart spotlighting highest-refund SKUs (`Cutting Board Oil 12oz`: `839`). |
-| Bottom Table | `tableEx` | `SKU Profitability & Refund Breakdown (USD)` | `sku`, `description`, `Units Sold`, `Order Count`, `Refund Count`, `Refund Rate Pct`, `Total Sales USD`, `Selling Fees USD`, `FBA Fees USD`, `Net Profit USD`, `Profit Margin Pct` | Complete product-level P&L table (high-margin kits like `Complete Care Kit 6 Pack` achieve **`77.7%` margin**). |
-| Bottom Slicers | `2× slicer` | `Country`, `Fulfillment Type` | `Transactions[Country]`, `Transactions[fulfillment]` | Bottom filter bar. |
+3. **Top 10 Products by Sales (Horizontal Bar Chart / Table in Power BI):** Ranks the highest-grossing products in USD. `Cutting Board Oil 12oz` leads at **$680.5K**, nearly double the runner-up `Finishing Kit` (**$374.5K**).
+4. **Sales by Country Map *(in Power BI)*:** Dark world map showing pie bubbles split by `Amazon` vs `Shopify`, sized by sales, with yellow country labels and a `Fulfillment Type` dropdown in the corner.
+5. **KPI Cards & Navigation:** Dynamic title banner, `Sales MoM Growth (%)`, `Total Sales`, `Profit MoM Growth (%)`, `Net Profit`, `Total Orders` (176,032), `Units Sold` (180,046), and vertical page navigation tabs.
 
 ---
 
-## Page 4: `Settlements & Cashflow` (`11` Visuals)
+## Page 2: Profit Overview
 
-**Purpose:** Cashflow tracking, biweekly (`14`-day) settlement reconciliation, bank payouts, and `Released` vs. `Deferred` balance monitoring.
+This page looks at marketplace fee costs, channel profitability (`Amazon` vs `Shopify`), and results across all 16 country reports.
 
-| Region | Visual Type | Title / Metric | Fields Used | Purpose / Insight |
-| :--- | :--- | :--- | :--- | :--- |
-| Header | `textbox` | `14-Day Settlements & Cashflow` | Static title | Page title banner. |
-| KPI 1 | `card` | `Net Operating Profit (USD)` | `_Measures[Net Profit USD]` | `$1,490,574.99`. |
-| KPI 2 | `card` | `Bank Transfers (USD)` | `_Measures[Bank Transfers USD]` | `-$1,425,747.30` paid out via bank transfers. |
-| KPI 3 | `card` | `Deferred Amount (USD)` | `_Measures[Deferred Amount USD]` | `$87,978.86` pending release (`6,619` rows). |
-| KPI 4 | `card` | `Refund Amount (USD)` | `_Measures[Refund Amount USD]` | Total sales value of refund rows. |
-| Middle-Left | `clusteredColumnChart` | `Monthly Net Profit by Status (Released vs Deferred, USD)` | `Dim_Date[MonthYear]`, `Transactions[Transaction Status]`, `Net Profit USD` | Monthly comparison of settled vs. pending funds. |
-| Middle-Right | `donutChart` | `Released vs Deferred Share (USD)` | `Transactions[Transaction Status]`, `Net Profit USD` | Overall payout split (`$1.40M` Released vs. `$87.98K` Deferred). |
-| Bottom Table | `tableEx` | `Settlement Window Summary (All 234 Biweekly Periods)` | `Dim_Settlements[Country]`, `settlement id`, `Currency`, date-only `Period Start` & `Period End`, `Order Count`, `Net Profit USD`, `Bank Transfers USD`, `Deferred Amount USD` | Reconciles every 14-day settlement cycle per country with clean date-only ranges. |
-| Bottom Slicers | `3× slicer` | `Country`, `Fulfillment Type`, `Transaction Status` | `Transactions[Country]`, `Transactions[fulfillment]`, `Transactions[Transaction Status]` | Bottom filter bar. |
+### Visuals on this page
+
+![Fees Share by Country and Channel Comparison](./images/page2_fees_pie_and_channel.png)
+
+1. **Total Marketplace Fees Share by Country (Pie Chart):** Shows how fees are concentrated by market. The **United States** makes up **85.6%** ($1.52M net), **Canada** is **12.2%** ($215.1K), the **United Kingdom** is **1.4%** ($25.5K), and the other 11 active markets total **0.8%** ($13.4K).
+2. **Amazon vs Shopify (Clustered Column Chart):** Compares sales, fees, and profit side by side. **Amazon** generates all **$3.35M** in product sales and **$2.05M** in profit. **Shopify** holds non-order rows (inventory fees, adjustments, transfers, debt) that were originally blank/`N/A` (**-$560.4K** net impact).
+3. **KPI Cards:** `Gross Order Sales` ($3.42M), `Total Fees` (-$1.77M), `Fee Rate` (51.71%), `Net Profit` ($1.49M), and `Profit Margin` (44.45%).
+4. **Country Summary Table & Filters:** Full table of orders, units, sales, fees, profit, margin, and refund rate for every market, paired with bottom slicers for `Country`, `Fulfillment Type`, and `Transaction Status`.
+
+| Country | Currency | Orders | Units | Net Sales (USD) | Fees (USD) | Net Profit (USD) | Margin | Refunds |
+| :--- | :---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| United States | USD | 150,286 | 153,574 | $2,898,803.60 | -$1,516,197.21 | $1,256,209.08 | 43.3% | 2,826 |
+| Canada | CAD | 21,948 | 22,540 | $394,192.71 | -$215,120.15 | $212,862.16 | 54.0% | 532 |
+| United Kingdom | GBP | 2,402 | 2,454 | $35,814.14 | -$25,503.28 | $10,367.44 | 28.9% | 33 |
+| Germany | EUR | 965 | 1,012 | $15,979.53 | -$8,536.29 | $7,716.06 | 48.3% | 20 |
+| France | EUR | 151 | 159 | $2,973.94 | -$1,864.81 | $1,148.88 | 38.6% | 0 |
+| Spain | EUR | 124 | 127 | $2,267.00 | -$1,287.39 | $1,013.32 | 44.7% | 6 |
+| Mexico | MXN | 32 | 43 | $1,000.25 | -$528.21 | $380.34 | 38.0% | 0 |
+| Italy | EUR | 37 | 37 | $737.07 | -$371.92 | $376.21 | 51.0% | 2 |
+| Netherlands | EUR | 20 | 20 | $427.54 | -$131.25 | $297.33 | 69.5% | 0 |
+| Belgium | EUR | 22 | 24 | $334.62 | -$129.05 | $210.46 | 62.9% | 1 |
+| Sweden | SEK | 11 | 13 | $216.05 | -$86.61 | $129.44 | 59.9% | 0 |
+| Turkiye | TRY | 22 | 31 | $177.21 | -$466.66 | -$241.15 | -136.1% | 4 |
+| Poland | PLN | 11 | 11 | $115.83 | -$29.21 | $86.62 | 74.8% | 0 |
+| Saudi Arabia | SAR | 1 | 1 | $30.04 | -$11.25 | $18.78 | 62.5% | 1 |
+| Brazil *(header-only)* | BRL | 0 | 0 | $0.00 | $0.00 | $0.00 | — | 0 |
+| Ireland *(header-only)* | EUR | 0 | 0 | $0.00 | $0.00 | $0.00 | — | 0 |
+
+---
+
+## Page 3: Profit by Products
+
+This page compares product profitability and return counts across all 61 SKUs.
+
+### Visuals on this page
+
+![Top 10 Products by Net Profit and Refund Count](./images/page3_top10_profit_and_refunds.png)
+
+1. **Top 10 Products by Net Profit (Column Chart):** Highlights the biggest profit drivers in green. `Cutting Board Oil 12oz` brings in **$335.6K** (49.3% margin), while `Finishing Kit` (**$271.5K**, 72.5% margin) and `Oil & Wax Kit (2 Pack)` (**$249.7K**, 67.8% margin) earn almost as much with far stronger margins.
+2. **Top 10 Products by Refund Count (Horizontal Bar Chart):** Flags the most frequently returned items. `Cutting Board Oil 12oz` leads with **839 refunds** (driven by high order volume), followed by `Oil & Wax Kit (2 Pack)` (204) and `Mineral Oil 8oz (Unscented)` (201).
+3. **KPI Cards:** `Total Units Sold` (180,046), `Total Orders` (176,032), `Total Refunds` (3,425), and `Refund Rate` (1.95%).
+4. **SKU Breakdown Table & Filters:** Full product-level table with units, orders, refunds, sales, selling fees, FBA fees, profit, and margin, plus bottom slicers for `Country` and `Fulfillment Type`.
+
+---
+
+## Page 4: Settlements & Cashflow
+
+This page tracks how operating profit moves through biweekly (14-day) settlement cycles and compares released funds with deferred balances.
+
+### Visuals on this page
+
+![Monthly Net Profit by Status and Released vs Deferred Share](./images/page4_settlements_and_status.png)
+
+1. **Monthly Net Profit by Status (Column Chart):** Separates **Released** vs **Deferred** profit by month. January through November are fully released, while **December** holds most of the deferred balance because the latest settlement window is still open.
+2. **Released vs Deferred Share (Donut Chart):** Overall, **94.1% ($1.40M)** of operating profit is released and **5.9% ($88.0K)** is deferred.
+3. **KPI Cards:** `Net Operating Profit` ($1.49M), `Bank Transfers` (-$1.43M), `Deferred Amount` ($87.98K), and `Refund Amount`.
+4. **Settlement Window Table & Filters:** Lists all **234 biweekly settlement windows** by country and currency with date-only `Period Start` and `Period End` columns, plus bottom slicers for `Country`, `Fulfillment Type`, and `Transaction Status`.
