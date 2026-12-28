@@ -12,7 +12,6 @@ Gives executives a single-screen snapshot of revenue, operating profit momentum,
 
 ![Sales and Profit Trend](./images/page1_sales_profit_trend.png)
 
-### Visual-by-visual breakdown
 1. **Dynamic Title Banner (`card`):** Updates automatically with the selected country, fulfillment channel, and date range (`01 Jan 2026 – 15 Dec 2026`).
 2. **KPI Cards (`4× card` top row + `2× card` bottom-left):**
    - `Sales MoM Growth (%)` — compares November full-month sales vs. October (**+51.3%**).
@@ -37,7 +36,6 @@ Breaks down marketplace fee costs, compares `Amazon` vs `Shopify` economics, and
 
 ![Page 2 Layout Preview](./images/overview_page2.png)
 
-### Visual-by-visual breakdown
 1. **KPI Strip (`5× card`):** `Gross Order Sales` (**$3.42M**), `Total Fees` (**-$1.77M**), `Fee Rate` (**51.71%**), `Net Profit` (**$1.49M**), and `Profit Margin` (**44.45%**).
 2. **Total Fees Share by Country (`pieChart`):** Shows where marketplace fees are concentrated.
    - **United States:** $1.52M net (**85.6%**)
@@ -75,7 +73,6 @@ Evaluates SKU-level earnings, margins, and refund counts across all 61 anonymize
 
 ![Top 10 Products by Net Profit and Refund Count](./images/page3_top10_profit_and_refunds.png)
 
-### Visual-by-visual breakdown
 1. **KPI Strip (`4× card`):** `Total Units Sold` (**180,046**), `Total Orders` (**176,032**), `Total Refunds` (**3,425**), and `Refund Rate` (**1.95%**).
 2. **Top 10 Products by Net Profit (`clusteredColumnChart`):** Green vertical bars ranking the highest-earning SKUs. `Cutting Board Oil 12oz` earns **$335.6K** (49.3% margin), while `Finishing Kit` (**$271.5K**, 72.5% margin) and `Oil & Wax Kit (2 Pack)` (**$249.7K**, 67.8% margin) generate strong profit with far higher margins.
 3. **Top 10 Products by Refund Count (`clusteredBarChart`):** Orange horizontal bars highlighting the most refunded items. `Cutting Board Oil 12oz` leads with **839 refunds** due to high sales volume, followed by `Oil & Wax Kit (2 Pack)` (**204**) and `Mineral Oil 8oz (Unscented)` (**201**).
@@ -90,7 +87,6 @@ Reconciles operating profit with biweekly (14-day) bank payouts and monitors how
 
 ![Monthly Net Profit by Status and Released vs Deferred Share](./images/page4_settlements_and_status.png)
 
-### Visual-by-visual breakdown
 1. **KPI Strip (`4× card`):** `Net Operating Profit` (**$1.49M**), `Bank Transfers` (**-$1.43M**), `Deferred Amount` (**$87.98K**), and `Refund Amount`.
 2. **Monthly Net Profit by Status (`clusteredColumnChart`):** Side-by-side green (`Released`) and orange (`Deferred`) bars for each month. Months Jan–Nov are completely released, while **December** holds most of the deferred balance because the latest settlement cycle is still open.
 3. **Released vs Deferred Share (`donutChart`):** Shows **94.1% ($1.40M)** released vs. **5.9% ($88.0K)** deferred across 6,619 rows.
